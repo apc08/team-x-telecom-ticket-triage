@@ -1,0 +1,13 @@
+# Datasets
+data/
+telecom-conversation-corpus/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+
+# Environment variables
+.env
