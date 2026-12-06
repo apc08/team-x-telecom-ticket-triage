@@ -1,0 +1,128 @@
+{
+  "version": "v3-draft",
+  "intents": {
+    "network_and_connectivity": {
+      "description": "Problems with the mobile network itself: data connection, signal, coverage or a full outage.",
+      "sub_intents": {
+        "internet_connectivity_issues": "Mobile data, broadband or hotspot is slow, unstable or does not connect while voice service works or is not mentioned; not for weak signal or total loss of service (coverage_and_outage).",
+        "coverage_and_outage": "Weak or no signal, poor reception in an area or indoors, coverage questions, total loss of calls, texts and data at once, or a network outage; not for data-only speed problems (internet_connectivity_issues)."
+      }
+    },
+    "roaming": {
+      "description": "Using the phone abroad and international calling or texting.",
+      "sub_intents": {
+        "roaming_inquiry": "Questions before or during a trip about roaming or international plans, rates, bundles and coverage abroad when nothing is broken; not for activating a pack (roaming_management) or failures (roaming_issues).",
+        "roaming_management": "Activate, deactivate, buy, change or set up roaming, an international pack or travel features (data roaming settings, call forwarding abroad), including a pack that was bought but not applied.",
+        "roaming_issues": "Something does not work abroad or on international calls and texts: no service or data abroad, international calls or messages fail, poor quality on international calls; charges go to billing."
+      }
+    },
+    "sim_and_esim": {
+      "description": "Physical SIM, eSIM and lost or stolen phones.",
+      "sub_intents": {
+        "sim_card_service": "New, replacement or damaged SIM or eSIM, SIM activation, Global SIM card problems and SIM compatibility with a new phone; not for lost or stolen phones (lost_stolen_sim).",
+        "lost_stolen_sim": "A phone or SIM is lost or stolen: report it, block the line or device, track it, get a replacement."
+      }
+    },
+    "billing": {
+      "description": "The customer's bill from the operator and paying it.",
+      "sub_intents": {
+        "billing_inquiry": "Questions about the bill without disputing it: statement, paperless bill, billing cycle, balance, past charges, bill credits, payment plan options.",
+        "incorrect_charges_and_refunds": "Disputes an unexpected, wrong, double or unauthorized charge on the bill, or asks for a refund or credit, including for an unused service.",
+        "payment_issue": "Paying the operator bill fails or needs help: payment declined or not posted, autopay setup or errors, service suspended for non-payment; paying shops with the phone goes to mobile_payments."
+      }
+    },
+    "plan_and_tariff": {
+      "description": "Service plans, their features, add-ons, lines and cancellation.",
+      "sub_intents": {
+        "plan_information": "Questions about the current or available plans: features, data and minute limits, allowance usage, price, which plan fits, activating a new plan; not for switching an existing plan (plan_upgrade_downgrade).",
+        "add_ons_and_lines": "Add or remove lines, family or shared plans, add-ons, bundles and optional plan features.",
+        "plan_upgrade_downgrade": "Move the existing plan to another one: more or less data or minutes, a cheaper or premium tier.",
+        "plan_cancellation": "Cancel the service or a plan, switch to another carrier or port the number out, including mentions of a competitor offer."
+      }
+    },
+    "device_and_setup": {
+      "description": "Phones, accessories and connected devices: setup, faults and compatibility.",
+      "sub_intents": {
+        "device_setup": "Set up or configure a phone, accessory or smart device, or ask how to do it: first activation, data transfer, tethering, parental controls, sync and settings; not for something that used to work and broke.",
+        "software_issues": "The phone OS, an app, an update or a software feature errors, crashes or works incorrectly.",
+        "hardware_issues": "A physical fault of a phone or accessory: battery, screen, charging, speaker, buttons, overheating or damage; not for pairing problems.",
+        "bluetooth_accessories": "Pairing or connecting wireless or Bluetooth accessories (earbuds, headphones, speakers, smartwatch, car kit) with the phone.",
+        "device_compatibility": "Whether a device, accessory or service works with the customer's phone, OS or network, or two devices do not work together (IoT, AR/VR, wearables)."
+      }
+    },
+    "account_and_security": {
+      "description": "Access to the customer account, account details and security.",
+      "sub_intents": {
+        "account_access": "Cannot log in to the account, portal or app, password or PIN reset, locked out of the account.",
+        "account_management": "Update account details (address, contact, name, PIN), transfer ownership, change account settings, view account information or usage history.",
+        "security_and_privacy": "Suspected hacking, fraud, SIM swap or compromised data, privacy of personal or location data, security features and settings."
+      }
+    },
+    "communication_services": {
+      "description": "Voice calls, messaging, spam and voicemail on the home network.",
+      "sub_intents": {
+        "call_issues": "Voice calls fail, drop or sound bad, including Wi-Fi calling, call waiting and call forwarding; not for international calls (roaming_issues) or no signal in an area (coverage_and_outage).",
+        "messaging_issues": "SMS, MMS or messaging app problems: messages not sent or received, delivery or read receipts, group messages.",
+        "spam_and_call_blocking": "Spam or unwanted calls and texts, robocalls, blocking numbers, opting out of marketing messages.",
+        "voicemail_issue": "Voicemail setup, access or greeting, visual voicemail, voicemail transcription and call recording."
+      }
+    },
+    "device_sales_and_orders": {
+      "description": "Buying devices and accessories and what happens with an order after purchase.",
+      "sub_intents": {
+        "device_purchase": "Buying a phone or accessory: choice, price, financing, availability, trade-in value and device upgrade offers.",
+        "order_delivery_and_returns": "Order status or tracking, delayed, missing or wrong delivery, return, exchange or replacement of a recently bought item, problems with a trade-in in progress."
+      }
+    },
+    "warranty_insurance_and_repair": {
+      "description": "Warranty, device protection or insurance and repairs.",
+      "sub_intents": {
+        "warranty_and_insurance_inquiry": "Questions about warranty, device protection or insurance: what is covered, cost, terms, buying or changing a protection plan.",
+        "claims_and_repair": "File or follow up an insurance claim, book a repair, repair status or quality."
+      }
+    },
+    "digital_services": {
+      "description": "Value-added digital services from the operator.",
+      "sub_intents": {
+        "cloud_and_data_services": "Cloud storage, backup, sync and file sharing services.",
+        "streaming_and_entertainment": "Video, TV, music and gaming services and subscriptions, including Cloud DVR.",
+        "other_digital_services": "Other digital services: VPN, IoT platforms, smart home and security services, health and fitness apps, location-based services, business apps."
+      }
+    },
+    "mobile_payments": {
+      "description": "Paying shops and services with the phone and managing the mobile wallet.",
+      "sub_intents": {
+        "transaction_issues": "A payment made with the phone fails or goes wrong: declined, error, card missing at checkout, QR or NFC payment not going through.",
+        "wallet_and_payment_management": "Set up or manage the mobile wallet and payment methods: add or remove cards, link a bank account, top-ups, suspend contactless payments, loyalty cards."
+      }
+    },
+    "general_inquiry": {
+      "description": "Requests that fit no other intent and messages with no request at all.",
+      "sub_intents": {
+        "other_support": "A concrete request or question that fits no other intent: company policies, contract terms, store hours, support channels, data retention, general questions about the operator.",
+        "no_clear_request": "The message names no service or problem: only a greeting, name, account number, PIN or verification details, or a complaint about repeating information; if any topic is named, use that topic."
+      }
+    }
+  },
+  "sentiment": {
+    "negative": "The customer expresses an emotion about the situation: frustration, anger, annoyance, worry, dissatisfaction, complaints about earlier unresolved contacts, threats to leave, or stage directions such as (agitated), (rudely), *sighs*.",
+    "neutral": "A calm question, request or problem report with no expressed emotion. A problem described calmly is neutral. Greetings and routine courtesy do not change sentiment.",
+    "positive": "Satisfaction, praise or gratitude for help received or a resolved issue. Routine courtesy such as \"thanks for picking up my call\" is not positive."
+  },
+  "urgency": {
+    "high": "Total loss of service, a lost or stolen phone or SIM, service not working while abroad, a hacked, fraudulent or locked account, a double or unauthorized charge, or an explicit need for immediate help.",
+    "medium": "An active problem with degraded or partly working service, a device or an app: slow internet, dropped calls, messages not sent, a disputed charge, a failed bill payment, an undelivered order, a claim or repair follow-up.",
+    "low": "Questions and requests with no active problem: plan information and changes, add-ons, roaming questions before a trip, purchases, policies, cancellation without a fault, and messages with no clear request."
+  },
+  "v2_to_v3": {
+    "signal_and_coverage_issues": "coverage_and_outage",
+    "no_service_or_outage": "coverage_and_outage",
+    "sim_management": "sim_card_service",
+    "sim_issues": "sim_card_service",
+    "incorrect_charges": "incorrect_charges_and_refunds",
+    "refund": "incorrect_charges_and_refunds",
+    "order_and_delivery": "order_delivery_and_returns",
+    "returns_and_replacements": "order_delivery_and_returns",
+    "store_hours_policy": "other_support"
+  }
+}
