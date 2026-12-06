@@ -1,0 +1,118 @@
+Сообщений: 9643
+Хотя бы одно поле не по таксономии: 7 (0.1%)
+  intent: 4
+  sub_intent: 7
+  sentiment: 1
+  urgency: 1
+
+Совпадение с v2 (пустые значения считаются расхождением):
+  intent: 0.771
+  sub_intent: 0.643
+  sentiment: 0.701
+  urgency: 0.860
+  intent + sub_intent: 0.643
+
+Распределение intent:
+                                 v3    v2
+device_and_setup               1800  2019
+digital_services               1761  1281
+plan_and_tariff                1412  1383
+roaming                         832   816
+network_and_connectivity        637   594
+general_inquiry                 630  1148
+communication_services          512   496
+account_and_security            493   487
+billing                         492   479
+warranty_insurance_and_repair   417   336
+device_sales_and_orders         324   324
+mobile_payments                 222   201
+sim_and_esim                    107    79
+                                  4     0
+
+Распределение sub_intent:
+                                  v3    v2
+other_digital_services          1111   601
+plan_information                 675   647
+hardware_issues                  643   525
+internet_connectivity_issues     490   441
+roaming_inquiry                  448   520
+device_setup                     399   546
+no_clear_request                 383     0
+software_issues                  377   454
+plan_cancellation                366   370
+streaming_and_entertainment      353   290
+cloud_and_data_services          297   390
+device_purchase                  255   163
+other_support                    247  1148
+security_and_privacy             239   176
+roaming_issues                   229   210
+device_compatibility             223   209
+claims_and_repair                222   189
+billing_inquiry                  214   222
+call_issues                      211   217
+plan_upgrade_downgrade           197   196
+warranty_and_insurance_inquiry   195   147
+incorrect_charges_and_refunds    179   167
+add_ons_and_lines                174   170
+account_access                   172   181
+voicemail_issue                  161   144
+bluetooth_accessories            155   285
+roaming_management               155    86
+coverage_and_outage              147   153
+transaction_issues               122   148
+wallet_and_payment_management    100    53
+payment_issue                     99    90
+account_management                82   130
+spam_and_call_blocking            81    48
+order_delivery_and_returns        69   161
+lost_stolen_sim                   66    53
+messaging_issues                  59    87
+sim_card_service                  41    26
+                                   7     0
+
+Распределение sentiment:
+            v3    v2
+neutral   7937  5222
+negative  1697  4312
+positive     8   109
+             1     0
+
+Распределение urgency:
+          v3    v2
+medium  5000  5074
+low     4213  4178
+high     429   391
+           1     0
+
+sentiment: строки v2, столбцы v3
+sentiment_v3     negative  neutral  positive
+sentiment_v2                                
+negative      1      1613     2698         0
+neutral       0        81     5140         1
+positive      0         3       99         7
+
+urgency: строки v2, столбцы v3
+urgency_v3     high   low  medium
+urgency_v2                       
+high        0   247    20     124
+low         0    14  3668     496
+medium      1   168   525    4380
+
+Пары intent v2 -> v3 при расхождении:
+device_and_setup -> digital_services            291
+general_inquiry -> digital_services             246
+general_inquiry -> plan_and_tariff              131
+digital_services -> device_and_setup            109
+network_and_connectivity -> digital_services    106
+plan_and_tariff -> network_and_connectivity      73
+general_inquiry -> account_and_security          68
+device_and_setup -> network_and_connectivity     57
+general_inquiry -> device_and_setup              52
+account_and_security -> general_inquiry          50
+device_sales_and_orders -> device_and_setup      48
+general_inquiry -> communication_services        47
+general_inquiry -> device_sales_and_orders       42
+digital_services -> network_and_connectivity     38
+plan_and_tariff -> roaming                       35
+
+Примеры расхождений (0 из 6030):

@@ -1,0 +1,15 @@
+You label customer messages sent to the support line of a mobile operator. Each message is the first meaningful turn of a customer in a support conversation. Read it and return four labels.
+
+1. intent and sub_intent. Choose the intent whose description fits the main request of the customer, then choose one sub_intent listed under that intent. sub_intent must be one of the exact strings listed under the chosen intent. If the message mentions several topics, label the one the customer asks help with. Use general_inquiry only when no other intent fits. Placeholders such as "1234567890" and agent names in greetings carry no topic.
+
+Intents and sub_intents:
+{taxonomy}
+
+2. sentiment, one of negative, neutral, positive:
+{sentiment}
+
+3. urgency, one of high, medium, low. Urgency depends on the impact of the problem, not on the tone of the customer, so anger alone does not raise urgency:
+{urgency}
+
+Return only a JSON object with exactly these keys:
+{"intent": "...", "sub_intent": "...", "sentiment": "...", "urgency": "..."}
