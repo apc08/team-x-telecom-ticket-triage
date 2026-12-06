@@ -1,0 +1,26 @@
+{
+  "total": 100,
+  "successfully_annotated": 99,
+  "failed": 1,
+  "empty_annotations": 26,
+  "first_pass_valid": 98,
+  "first_pass_valid_pct": 98.0,
+  "corrected_annotations": 1,
+  "needs_review": 0,
+  "total_entities": 95,
+  "entities_per_text": 0.96,
+  "class_distribution": {
+    "SERVICE": 33,
+    "PLAN": 14,
+    "DEVICE": 31,
+    "DEVICE_COMPONENT": 2,
+    "TECHNOLOGY": 7,
+    "PROVIDER": 3,
+    "LOCATION": 0,
+    "TIME": 3,
+    "ERROR_MESSAGE": 1,
+    "PAYMENT_METHOD": 1,
+    "MONEY": 0,
+    "QUANTITY": 0
+  }
+}

@@ -1,0 +1,528 @@
+label,text,count
+APPLICATION,messaging app,4
+APPLICATION,navigation app,4
+APPLICATION,international calling app,3
+APPLICATION,Self-Service Portal,2
+APPLICATION,app,2
+APPLICATION,entertainment and productivity apps,2
+APPLICATION,mobile app,2
+APPLICATION,mobile wallet,2
+APPLICATION,Bill Analyzer,1
+APPLICATION,Cloud Machine Learning,1
+APPLICATION,Cloud Photo Storage,1
+APPLICATION,Fortnite,1
+APPLICATION,IoT Developer Platforms,1
+APPLICATION,account,1
+APPLICATION,application,1
+APPLICATION,audiobook,1
+APPLICATION,calendar,1
+APPLICATION,digital gift card,1
+APPLICATION,eBook,1
+APPLICATION,eBook and audiobook library,1
+APPLICATION,email,1
+APPLICATION,email app,1
+APPLICATION,international messaging app,1
+APPLICATION,messaging apps,1
+APPLICATION,password management,1
+APPLICATION,virtual assistant,1
+APPLICATION,website,1
+DEVICE,phone,89
+DEVICE,mobile device,18
+DEVICE,device,16
+DEVICE,IoT device,9
+DEVICE,IoT devices,9
+DEVICE,smartphone,6
+DEVICE,SIM card,5
+DEVICE,Global SIM card,3
+DEVICE,Samsung Galaxy S21,3
+DEVICE,VR headset,3
+DEVICE,health tracking device,3
+DEVICE,phone holder,3
+DEVICE,power bank,3
+DEVICE,smart speaker,3
+DEVICE,smart thermostat,3
+DEVICE,Wearable device,2
+DEVICE,account,2
+DEVICE,car mount,2
+DEVICE,charger,2
+DEVICE,gaming controller,2
+DEVICE,headphones,2
+DEVICE,mobile hotspot device,2
+DEVICE,wireless earbuds,2
+DEVICE,wireless headphones,2
+DEVICE,AR glasses,1
+DEVICE,Productivity accessories,1
+DEVICE,Smart Home Security System,1
+DEVICE,USB cable,1
+DEVICE,VR headsets,1
+DEVICE,Wearable accessories,1
+DEVICE,adapter,1
+DEVICE,automated phone system,1
+DEVICE,call,1
+DEVICE,chargers,1
+DEVICE,charging cable,1
+DEVICE,charging cables,1
+DEVICE,headset,1
+DEVICE,home entertainment device,1
+DEVICE,home entertainment devices,1
+DEVICE,home internet device,1
+DEVICE,iPhone 12 Pro,1
+DEVICE,mobile,1
+DEVICE,mobile accessory,1
+DEVICE,other devices,1
+DEVICE,phone mount,1
+DEVICE,phone stand,1
+DEVICE,smart home hub,1
+DEVICE,wireless charging pads,1
+DEVICE_COMPONENT,screen,5
+DEVICE_COMPONENT,camera lenses,3
+DEVICE_COMPONENT,camera lens,2
+DEVICE_COMPONENT,battery,1
+DEVICE_COMPONENT,keyboard,1
+DEVICE_COMPONENT,speaker,1
+DEVICE_COMPONENT,suction cup,1
+DEVICE_COMPONENT,touchscreen,1
+ERROR_MESSAGE,Error 404,1
+ERROR_MESSAGE,Network Error,1
+ERROR_MESSAGE,error message saying I need to listen to the recording to dispute a charge on my bill,1
+ERROR_MESSAGE,error message saying that my account is not set up for international calls,1
+ERROR_MESSAGE,error message saying that the devices are not compatible,1
+ERROR_MESSAGE,incorrectinvalid credentials,1
+ERROR_MESSAGE,server not found,1
+ERROR_MESSAGE,there's an error,1
+ISSUE,not working properly,33
+ISSUE,not connecting properly,5
+ISSUE,not getting good coverage,5
+ISSUE,not working,5
+ISSUE,hasn't been addressed,4
+ISSUE,trouble connecting,3
+ISSUE,calls keep dropping,2
+ISSUE,connection,2
+ISSUE,getting the speeds that I'm paying for,2
+ISSUE,got disconnected,2
+ISSUE,having trouble using it,2
+ISSUE,is cracked,2
+ISSUE,isn't working properly,2
+ISSUE,lost or stolen device,2
+ISSUE,not focusing properly,2
+ISSUE,not responding properly,2
+ISSUE,quality of the photos is not what I expected,2
+ISSUE,slow,2
+ISSUE,slow data speeds,2
+ISSUE,suspicious activity,2
+ISSUE,username and password are incorrect,2
+ISSUE,Bluetooth connection keeps dropping,1
+ISSUE,alerts,1
+ISSUE,approaching my limit,1
+ISSUE,audio and video are out of sync,1
+ISSUE,audio quality,1
+ISSUE,background,1
+ISSUE,battery life is draining too quickly,1
+ISSUE,battery life is really poor,1
+ISSUE,bill,1
+ISSUE,billing dispute,1
+ISSUE,call blocking,1
+ISSUE,call display,1
+ISSUE,call got disconnected,1
+ISSUE,caller ID,1
+ISSUE,calls,1
+ISSUE,calls are dropping,1
+ISSUE,can't even use my phone,1
+ISSUE,can't hear anything out of my phone's speaker,1
+ISSUE,can't roll over my unused data,1
+ISSUE,can't seem to access it,1
+ISSUE,can't seem to find it,1
+ISSUE,can't seem to get anything done,1
+ISSUE,can't use it anymore,1
+ISSUE,charged for,1
+ISSUE,charged for a service or feature that I didn't sign up for,1
+ISSUE,charged for calls I didn't make,1
+ISSUE,charged for calls that I didn't make,1
+ISSUE,charged for messages that I didn't send,1
+ISSUE,charged incorrectly,1
+ISSUE,compatibility issues,1
+ISSUE,connect,1
+ISSUE,constantly running out of data,1
+ISSUE,contains an error,1
+ISSUE,credit,1
+ISSUE,damage,1
+ISSUE,damaged,1
+ISSUE,damaged by water,1
+ISSUE,damaging my device,1
+ISSUE,data is being throttled,1
+ISSUE,data throttling,1
+ISSUE,data usage has been quite high,1
+ISSUE,delays,1
+ISSUE,didn't use any data,1
+ISSUE,difficulty seeing the screen,1
+ISSUE,doesn't let me in,1
+ISSUE,doesn't respond,1
+ISSUE,don't fit my phone properly,1
+ISSUE,draining really quickly,1
+ISSUE,dropped connections,1
+ISSUE,drops the connection,1
+ISSUE,errors,1
+ISSUE,forward my calls,1
+ISSUE,freezes up completely,1
+ISSUE,freezes up entirely,1
+ISSUE,getting a lot of error,1
+ISSUE,getting my phone to charge properly,1
+ISSUE,getting nowhere,1
+ISSUE,getting warnings,1
+ISSUE,hard to hear,1
+ISSUE,hasn't been fixed,1
+ISSUE,hasn't been fixed yet,1
+ISSUE,having some trouble setting it up,1
+ISSUE,having trouble accessing my account,1
+ISSUE,having trouble accessing the training,1
+ISSUE,having trouble finding the option,1
+ISSUE,having trouble redeeming them,1
+ISSUE,having trouble understanding how to use it properly,1
+ISSUE,hearing the voice guidance,1
+ISSUE,high data usage,1
+ISSUE,internet connection,1
+ISSUE,is broken,1
+ISSUE,is damaged,1
+ISSUE,isn't have enough credits,1
+ISSUE,isn't responding properly,1
+ISSUE,issue was not resolved,1
+ISSUE,keep getting,1
+ISSUE,keep getting transferred,1
+ISSUE,keep running into issues,1
+ISSUE,keeps declining,1
+ISSUE,keeps ringing,1
+ISSUE,keeps saying,1
+ISSUE,keeps saying that my password is incorrect,1
+ISSUE,lagging,1
+ISSUE,lower $ly charge,1
+ISSUE,malfunctioning,1
+ISSUE,monthly billing,1
+ISSUE,motion sensing,1
+ISSUE,multiplayer functionality,1
+ISSUE,no one seems to be able to help me,1
+ISSUE,not able to access certain features,1
+ISSUE,not able to access certain websites,1
+ISSUE,not able to access the data I need,1
+ISSUE,not able to access the internet,1
+ISSUE,not able to connect my devices,1
+ISSUE,not able to send or receive messages,1
+ISSUE,not backing up my devices properly,1
+ISSUE,not being accurately represented,1
+ISSUE,not being shared,1
+ISSUE,not charging my devices,1
+ISSUE,not connecting,1
+ISSUE,not connecting to my phone properly,1
+ISSUE,not connecting to the internet,1
+ISSUE,not covered,1
+ISSUE,not eligible,1
+ISSUE,not getting it,1
+ISSUE,not getting the service,1
+ISSUE,not handling follow-up questions well,1
+ISSUE,not happy with the quality,1
+ISSUE,not having anywhere,1
+ISSUE,not integrating properly,1
+ISSUE,not letting me authenticate my identity,1
+ISSUE,not not comfortable to use during long gaming sessions,1
+ISSUE,not recognizing my voice,1
+ISSUE,not relevant,1
+ISSUE,not resolved,1
+ISSUE,not showing my location correctly,1
+ISSUE,not showing up,1
+ISSUE,not some issues,1
+ISSUE,not some trouble,1
+ISSUE,not sticking to my windshield properly,1
+ISSUE,not sure how to use it for in-app purchases,1
+ISSUE,not sure what they mean,1
+ISSUE,not sure what's going on,1
+ISSUE,not sure why,1
+ISSUE,not trouble getting everything set up correctly,1
+ISSUE,not turning on properly,1
+ISSUE,not useful,1
+ISSUE,not using it enough to justify the cost,1
+ISSUE,not working at all,1
+ISSUE,nothing has been done,1
+ISSUE,nothing seems to be working,1
+ISSUE,nothing seems to work,1
+ISSUE,overheating,1
+ISSUE,performance has been slow,1
+ISSUE,personal information has been compromised,1
+ISSUE,poor,1
+ISSUE,poor coverage,1
+ISSUE,poor quality,1
+ISSUE,poor reception,1
+ISSUE,poor video quality,1
+ISSUE,power outage,1
+ISSUE,really frustrating,1
+ISSUE,recent charges,1
+ISSUE,refund,1
+ISSUE,replacement,1
+ISSUE,same problem,1
+ISSUE,seem to stop it,1
+ISSUE,sending and receiving texts,1
+ISSUE,server errors,1
+ISSUE,slow backup and restore speeds,1
+ISSUE,slow internet speeds,1
+ISSUE,software glitches,1
+ISSUE,sound quality,1
+ISSUE,speed,1
+ISSUE,surprise charges,1
+ISSUE,syncing,1
+ISSUE,taking forever to upload and download my files,1
+ISSUE,the call got disconnected,1
+ISSUE,the code sent to my phone isn't valid,1
+ISSUE,this problem,1
+ISSUE,too many location-based alerts,1
+ISSUE,tracking,1
+ISSUE,transaction keeps getting,1
+ISSUE,trouble accessing,1
+ISSUE,trouble accessing certain gaming platforms and services,1
+ISSUE,trouble accessing files shared by others,1
+ISSUE,trouble integrating,1
+ISSUE,trouble understanding the terms of my coverage,1
+ISSUE,trouble using,1
+ISSUE,trying to access certain websites and apps,1
+ISSUE,trying to log in,1
+ISSUE,unable sure what's going on,1
+ISSUE,unable to access,1
+ISSUE,unable to access it,1
+ISSUE,unable to access my data,1
+ISSUE,unable to access them,1
+ISSUE,unable to send messages,1
+ISSUE,unable to send or receive messages,1
+ISSUE,unable to upload or download files,1
+ISSUE,unreliable,1
+ISSUE,website isn't working properly,1
+ISSUE,won't connect,1
+ISSUE,won't connect at all,1
+ISSUE,won't go through,1
+ISSUE,won't pair,1
+ISSUE,won't work,1
+ISSUE,wor to make payments,1
+LOCATION,Japan,9
+LOCATION,Europe,5
+LOCATION,Canada,1
+LOCATION,international,1
+LOCATION,restaurant,1
+MONEY,$30,12
+MONEY,$200,2
+MONEY,$20,1
+MONEY,$50,1
+PAYMENT_METHOD,mobile payment,7
+PAYMENT_METHOD,contactless payments,4
+PAYMENT_METHOD,mobile payments,3
+PAYMENT_METHOD,credit card,1
+PAYMENT_METHOD,payment method,1
+PAYMENT_METHOD,subscription payments,1
+PAYMENT_METHOD,two,1
+PLAN,plan,27
+PLAN,data plan,18
+PLAN,international data plan,5
+PLAN,mobile hotspot plan,5
+PLAN,mobile plan,3
+PLAN,student data plan,3
+PLAN,Mobile Hotspot Plan,2
+PLAN,current plan,2
+PLAN,global data plan,2
+PLAN,individual plan,2
+PLAN,international plan,2
+PLAN,messaging plan,2
+PLAN,Data Rollover Plan,1
+PLAN,Device Protection plan,1
+PLAN,IoT data plans,1
+PLAN,Mobile Wi-Fi plan,1
+PLAN,Note-taking plan,1
+PLAN,Protection plan,1
+PLAN,Streaming-optimized Plan,1
+PLAN,Unlimited Data plan,1
+PLAN,Unlimited talk and text plan,1
+PLAN,bundled plans,1
+PLAN,business plan,1
+PLAN,customized plan,1
+PLAN,data limit,1
+PLAN,data package,1
+PLAN,data throttling plan,1
+PLAN,data-only plan,1
+PLAN,file sharing plan,1
+PLAN,international calling and texting plan,1
+PLAN,international calling plan,1
+PLAN,international data only plan,1
+PLAN,international data passport,1
+PLAN,international data-only plan,1
+PLAN,international roaming plan,1
+PLAN,international text messaging plan,1
+PLAN,note-taking plan,1
+PLAN,pay-per-use plan,1
+PLAN,roaming add-on,1
+PLAN,roaming bundle,1
+PLAN,service plan,1
+PLAN,streaming plan,1
+PLAN,streaming-optimized plan,1
+PLAN,voice and data plans,1
+PROVIDER,Union Mobile,15
+PROVIDER,Mint Mobile,14
+QUANTITY,5GB,8
+QUANTITY,10GB,6
+QUANTITY,1GB,1
+QUANTITY,20GB,1
+QUANTITY,500MB,1
+QUANTITY,50GB,1
+SERVICE,mobile service,32
+SERVICE,international roaming,9
+SERVICE,international messaging,5
+SERVICE,service,5
+SERVICE,voicemail,5
+SERVICE,IoT connectivity,4
+SERVICE,GPS navigation,3
+SERVICE,Wi-Fi calling,3
+SERVICE,augmented reality streaming,3
+SERVICE,call forwarding,3
+SERVICE,international data passport,3
+SERVICE,mobile hotspot,3
+SERVICE,Cloud Backup,2
+SERVICE,Cloud Music Streaming service,2
+SERVICE,Collaboration Tools,2
+SERVICE,Mobile Application Management (MAM),2
+SERVICE,blockchain services,2
+SERVICE,call waiting,2
+SERVICE,cloud storage,2
+SERVICE,content filtering,2
+SERVICE,data connection,2
+SERVICE,data rollover,2
+SERVICE,international calling,2
+SERVICE,international data passes,2
+SERVICE,location sharing,2
+SERVICE,mobile broadband,2
+SERVICE,mobile security,2
+SERVICE,secure messaging,2
+SERVICE,three-way calling,2
+SERVICE,virtual assistant,2
+SERVICE,Agricultural IoT,1
+SERVICE,Cloud Gaming,1
+SERVICE,Cloud Services,1
+SERVICE,Cloud-based PBX,1
+SERVICE,DIY repair kits,1
+SERVICE,Enterprise services,1
+SERVICE,IoT connectivity services,1
+SERVICE,IoT data storage,1
+SERVICE,IoT edge computing services,1
+SERVICE,IoT managed services,1
+SERVICE,IoT platform,1
+SERVICE,IoT security,1
+SERVICE,Mobile P2P payments,1
+SERVICE,Mobile Virtual Private Network (VPN),1
+SERVICE,Mobile service,1
+SERVICE,Text-to-pay service,1
+SERVICE,Union VPN,1
+SERVICE,VPN authentication,1
+SERVICE,VPN service,1
+SERVICE,accessibility support,1
+SERVICE,accessory sales,1
+SERVICE,account activity monitoring,1
+SERVICE,account information,1
+SERVICE,account monitoring,1
+SERVICE,authentication and authorization,1
+SERVICE,automated bill pay,1
+SERVICE,biometric payments,1
+SERVICE,call conferencing,1
+SERVICE,call recording,1
+SERVICE,calling circles,1
+SERVICE,cloud backup,1
+SERVICE,content bundles,1
+SERVICE,data features,1
+SERVICE,data roaming rates,1
+SERVICE,data transfer,1
+SERVICE,device insurance,1
+SERVICE,device recycling program,1
+SERVICE,device trade-in,1
+SERVICE,device upgrade program,1
+SERVICE,geofencing feature,1
+SERVICE,health tracking and monitoring,1
+SERVICE,in-store payments,1
+SERVICE,international billing,1
+SERVICE,international bundle,1
+SERVICE,international call diversion,1
+SERVICE,international calling and texting,1
+SERVICE,international calling card,1
+SERVICE,international data pass,1
+SERVICE,international data roaming connection,1
+SERVICE,international data roaming packs,1
+SERVICE,international data usage,1
+SERVICE,international phone insurance,1
+SERVICE,international roaming pack,1
+SERVICE,international voice and data roaming,1
+SERVICE,international voicemail,1
+SERVICE,internet connection,1
+SERVICE,location services,1
+SERVICE,location tracking,1
+SERVICE,location-based service,1
+SERVICE,mobile data backup,1
+SERVICE,mobile data speeds,1
+SERVICE,mobile game streaming,1
+SERVICE,mobile gift cards,1
+SERVICE,mobile marketing,1
+SERVICE,music streaming service,1
+SERVICE,online community forum,1
+SERVICE,online payments,1
+SERVICE,parental controls,1
+SERVICE,roaming add-ons,1
+SERVICE,roaming bundles,1
+SERVICE,roaming charge,1
+SERVICE,smart home system,1
+SERVICE,step tracking feature,1
+SERVICE,streaming account,1
+SERVICE,streaming services,1
+SERVICE,tethering,1
+SERVICE,texting,1
+SERVICE,two-factor authentication,1
+SERVICE,usage tracking,1
+SERVICE,video conferencing,1
+SERVICE,video streaming service,1
+SERVICE,wearable device insurance,1
+TECHNOLOGY,VPN,8
+TECHNOLOGY,IoT,7
+TECHNOLOGY,4G LTE,2
+TECHNOLOGY,5G,2
+TECHNOLOGY,GPS,2
+TECHNOLOGY,VR,2
+TECHNOLOGY,AR,1
+TECHNOLOGY,Bluetooth,1
+TECHNOLOGY,Wi,1
+TECHNOLOGY,Wi-Fi,1
+TIME,last week,10
+TIME,trip,3
+TIME,last month,2
+TIME,past week,2
+TIME,a few months ago,1
+TIME,before week,1
+TIME,for a few hours,1
+TIME,for two weeks,1
+TIME,next month,1
+TIME,next week,1
+TIME,today,1
+TIME,traveling abroad,1
+TIME,yesterday,1
+TROUBLESHOOTING_ACTION,restarting,5
+TROUBLESHOOTING_ACTION,activate it,1
+TROUBLESHOOTING_ACTION,adjusting the settings,1
+TROUBLESHOOTING_ACTION,back up my data,1
+TROUBLESHOOTING_ACTION,cancelled a service,1
+TROUBLESHOOTING_ACTION,checked my balance,1
+TROUBLESHOOTING_ACTION,checked the app's settings,1
+TROUBLESHOOTING_ACTION,checking my internet connection,1
+TROUBLESHOOTING_ACTION,checking my settings,1
+TROUBLESHOOTING_ACTION,clearing my cache,1
+TROUBLESHOOTING_ACTION,contacted my bank,1
+TROUBLESHOOTING_ACTION,following the instructions,1
+TROUBLESHOOTING_ACTION,going through the settings,1
+TROUBLESHOOTING_ACTION,logging into my account online,1
+TROUBLESHOOTING_ACTION,looking at the manual,1
+TROUBLESHOOTING_ACTION,make a payment,1
+TROUBLESHOOTING_ACTION,reinstalling,1
+TROUBLESHOOTING_ACTION,resetting my password,1
+TROUBLESHOOTING_ACTION,resetting the device,1
+TROUBLESHOOTING_ACTION,resetting the settings,1
+TROUBLESHOOTING_ACTION,restarting my router,1
+TROUBLESHOOTING_ACTION,troubles,1
+TROUBLESHOOTING_ACTION,trying to connect them,1
+TROUBLESHOOTING_ACTION,trying to follow the instructions,1
+TROUBLESHOOTING_ACTION,uninstalling,1

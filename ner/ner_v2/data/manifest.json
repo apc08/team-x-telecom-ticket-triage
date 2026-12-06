@@ -1,0 +1,193 @@
+{
+  "dataset_name": "ner_labels_v2",
+  "annotation_version": "2.0",
+  "config_hash": "a157c9975a36927237e4b1ed88a12e57d80ec9a8cc2ec4a9736bfbd5ae5f4919",
+  "seed": 42,
+  "invalid_annotation_policy": "skip_without_repair",
+  "source": {
+    "path": "labels\\v3_finetuned\\labels_fixed.csv",
+    "sha256": "870e1d484896987d0c1e4776740e6fe302c815e49372ab50309931bb95aa010c"
+  },
+  "classes": [
+    "SERVICE",
+    "PLAN",
+    "DEVICE",
+    "DEVICE_COMPONENT",
+    "TECHNOLOGY",
+    "PROVIDER",
+    "LOCATION",
+    "TIME",
+    "ERROR_MESSAGE",
+    "PAYMENT_METHOD",
+    "MONEY",
+    "QUANTITY"
+  ],
+  "learned_classes": [
+    "SERVICE",
+    "PLAN",
+    "DEVICE",
+    "DEVICE_COMPONENT",
+    "TECHNOLOGY",
+    "PROVIDER",
+    "LOCATION",
+    "TIME",
+    "ERROR_MESSAGE",
+    "PAYMENT_METHOD"
+  ],
+  "formal_classes": [
+    "MONEY",
+    "QUANTITY"
+  ],
+  "annotation_config": {
+    "annotation_version": "2.0",
+    "validator_version": "2.0",
+    "model": "openai/gpt-4o-mini",
+    "api_base_url": "https://openrouter.ai/api/v1",
+    "temperature": 0.0,
+    "max_output_tokens": 2048,
+    "prompt_sha256": "877574ac75429e43653d2b25faea0af2fe6a00566c3973a79f116c2d25e086eb",
+    "taxonomy_sha256": "e0db2594395b926a0437690e42ceb8ceed7197dd89b6a3dd0aef543f46c79009",
+    "rules_sha256": "fa90d2c640311597163c154e0579c98182fc57abe7d71c59552f5b5ca5c0b1ea",
+    "dictionaries_sha256": "e6459dca275206d9e2b40757d6770eca158c3b02207c36fd13b187e0f0c4fb78",
+    "schema_sha256": "4da0c4c814d1d09b1b62e1e7c92e3e800bfb62e830f13507276463ace10752dc",
+    "tokenizer": "microsoft/deberta-v3-base",
+    "tokenizer_sha256": "a2ddc2fb79f39875f15ddc279b79387c8e17997a251f3713fe0b0f21a86e50a6"
+  },
+  "split_manifest": {
+    "dataset_name": "ner_labels_v2",
+    "annotation_version": "2.0",
+    "seed": 42,
+    "source": {
+      "path": "labels\\v3_finetuned\\labels_fixed.csv",
+      "sha256": "870e1d484896987d0c1e4776740e6fe302c815e49372ab50309931bb95aa010c"
+    },
+    "total_utterances": 9496,
+    "deduplication": "casefold + whitespace",
+    "split_ratios": {
+      "train": 0.8,
+      "val": 0.1,
+      "test": 0.1
+    },
+    "splits": {
+      "train": {
+        "rows": 7596,
+        "sha256": "968c92464df0b02e7d614a91acb1d0d83487bcb8c555ffa368e020ca4cbb6da8"
+      },
+      "val": {
+        "rows": 950,
+        "sha256": "1236d7775582a24950de5a6745efd1272fdcb7ba9dcc9da1213ae79144a2ad31"
+      },
+      "test": {
+        "rows": 950,
+        "sha256": "7c5159c33f88b6fd92d0aed2af670f45aa79e4d78106ecb6871a78340e5345b4"
+      }
+    },
+    "environment": {
+      "pandas": "3.0.2",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "processed": {
+    "train": {
+      "rows": 7336,
+      "skipped": 260,
+      "sha256": "47b19db445ee384c75dab29484da3f08dd74d3a6ad876763e96bff22f5c5377e"
+    },
+    "val": {
+      "rows": 919,
+      "skipped": 31,
+      "sha256": "da3c4bfd92af00e87eb1aa9d069e52ad06d28a594545eb6c0514995ed77d42c9"
+    },
+    "test": {
+      "rows": 918,
+      "skipped": 32,
+      "sha256": "bf0975b3cb1deddeb8ed22374a45be70a5a02b7ebd410d1a524c65c45b03a201"
+    }
+  },
+  "statistics": {
+    "train": {
+      "total": 7596,
+      "successfully_annotated": 7336,
+      "skipped": 260,
+      "empty_annotations": 1798,
+      "total_entities": 7583,
+      "entities_per_text": 1.034,
+      "class_distribution": {
+        "SERVICE": 2529,
+        "PLAN": 1356,
+        "DEVICE": 2365,
+        "DEVICE_COMPONENT": 137,
+        "TECHNOLOGY": 377,
+        "PROVIDER": 267,
+        "LOCATION": 130,
+        "TIME": 243,
+        "ERROR_MESSAGE": 101,
+        "PAYMENT_METHOD": 75,
+        "MONEY": 1,
+        "QUANTITY": 2
+      }
+    },
+    "val": {
+      "total": 950,
+      "successfully_annotated": 919,
+      "skipped": 31,
+      "empty_annotations": 230,
+      "total_entities": 930,
+      "entities_per_text": 1.012,
+      "class_distribution": {
+        "SERVICE": 309,
+        "PLAN": 164,
+        "DEVICE": 305,
+        "DEVICE_COMPONENT": 13,
+        "TECHNOLOGY": 53,
+        "PROVIDER": 35,
+        "LOCATION": 5,
+        "TIME": 24,
+        "ERROR_MESSAGE": 15,
+        "PAYMENT_METHOD": 6,
+        "MONEY": 1,
+        "QUANTITY": 0
+      }
+    },
+    "test": {
+      "total": 950,
+      "successfully_annotated": 918,
+      "skipped": 32,
+      "empty_annotations": 241,
+      "total_entities": 931,
+      "entities_per_text": 1.014,
+      "class_distribution": {
+        "SERVICE": 306,
+        "PLAN": 170,
+        "DEVICE": 291,
+        "DEVICE_COMPONENT": 22,
+        "TECHNOLOGY": 45,
+        "PROVIDER": 37,
+        "LOCATION": 17,
+        "TIME": 27,
+        "ERROR_MESSAGE": 6,
+        "PAYMENT_METHOD": 9,
+        "MONEY": 1,
+        "QUANTITY": 0
+      }
+    }
+  },
+  "environment": {
+    "packages": {
+      "pandas": "3.0.2",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.8.0",
+      "requests": "2.33.1",
+      "python-dotenv": "1.2.4",
+      "jsonschema": "4.26.0",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2",
+      "sentencepiece": "0.2.3",
+      "matplotlib": "3.10.9",
+      "tqdm": "4.67.3",
+      "ipython": "9.13.0",
+      "ipykernel": "7.2.0"
+    }
+  }
+}

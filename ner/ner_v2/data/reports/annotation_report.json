@@ -1,0 +1,68 @@
+{
+  "train": {
+    "total": 7596,
+    "successfully_annotated": 7336,
+    "skipped": 260,
+    "empty_annotations": 1798,
+    "total_entities": 7583,
+    "entities_per_text": 1.034,
+    "class_distribution": {
+      "SERVICE": 2529,
+      "PLAN": 1356,
+      "DEVICE": 2365,
+      "DEVICE_COMPONENT": 137,
+      "TECHNOLOGY": 377,
+      "PROVIDER": 267,
+      "LOCATION": 130,
+      "TIME": 243,
+      "ERROR_MESSAGE": 101,
+      "PAYMENT_METHOD": 75,
+      "MONEY": 1,
+      "QUANTITY": 2
+    }
+  },
+  "val": {
+    "total": 950,
+    "successfully_annotated": 919,
+    "skipped": 31,
+    "empty_annotations": 230,
+    "total_entities": 930,
+    "entities_per_text": 1.012,
+    "class_distribution": {
+      "SERVICE": 309,
+      "PLAN": 164,
+      "DEVICE": 305,
+      "DEVICE_COMPONENT": 13,
+      "TECHNOLOGY": 53,
+      "PROVIDER": 35,
+      "LOCATION": 5,
+      "TIME": 24,
+      "ERROR_MESSAGE": 15,
+      "PAYMENT_METHOD": 6,
+      "MONEY": 1,
+      "QUANTITY": 0
+    }
+  },
+  "test": {
+    "total": 950,
+    "successfully_annotated": 918,
+    "skipped": 32,
+    "empty_annotations": 241,
+    "total_entities": 931,
+    "entities_per_text": 1.014,
+    "class_distribution": {
+      "SERVICE": 306,
+      "PLAN": 170,
+      "DEVICE": 291,
+      "DEVICE_COMPONENT": 22,
+      "TECHNOLOGY": 45,
+      "PROVIDER": 37,
+      "LOCATION": 17,
+      "TIME": 27,
+      "ERROR_MESSAGE": 6,
+      "PAYMENT_METHOD": 9,
+      "MONEY": 1,
+      "QUANTITY": 0
+    }
+  }
+}

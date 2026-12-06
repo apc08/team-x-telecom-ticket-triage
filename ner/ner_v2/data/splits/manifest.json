@@ -1,0 +1,35 @@
+{
+  "dataset_name": "ner_labels_v2",
+  "annotation_version": "2.0",
+  "seed": 42,
+  "source": {
+    "path": "labels\\v3_finetuned\\labels_fixed.csv",
+    "sha256": "870e1d484896987d0c1e4776740e6fe302c815e49372ab50309931bb95aa010c"
+  },
+  "total_utterances": 9496,
+  "deduplication": "casefold + whitespace",
+  "split_ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "splits": {
+    "train": {
+      "rows": 7596,
+      "sha256": "968c92464df0b02e7d614a91acb1d0d83487bcb8c555ffa368e020ca4cbb6da8"
+    },
+    "val": {
+      "rows": 950,
+      "sha256": "1236d7775582a24950de5a6745efd1272fdcb7ba9dcc9da1213ae79144a2ad31"
+    },
+    "test": {
+      "rows": 950,
+      "sha256": "7c5159c33f88b6fd92d0aed2af670f45aa79e4d78106ecb6871a78340e5345b4"
+    }
+  },
+  "environment": {
+    "pandas": "3.0.2",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.8.0"
+  }
+}

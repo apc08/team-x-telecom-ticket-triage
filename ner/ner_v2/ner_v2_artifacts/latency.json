@@ -1,0 +1,9 @@
+{
+  "gpu": "Tesla T4",
+  "baseline_device": "CPU",
+  "batch_size": 16,
+  "validation_texts": 128,
+  "test_texts": 128,
+  "repeats": 3,
+  "fp16": true
+}

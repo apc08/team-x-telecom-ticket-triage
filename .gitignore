@@ -16,3 +16,18 @@ __pycache__/
 
 # Environment variables
 .env
+
+# Веса и чекпоинты NER-модели
+/ner/ner_v2/ner_v2_artifacts/best/
+/ner/ner_v2/results/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Архивы модели
+/ner/ner_v2/*.zip
+/ner/ner_v2/ner_v2_artifacts/*.zip
+
+# Кэш LLM-разметки
+/ner/ner_v2/data/cache/

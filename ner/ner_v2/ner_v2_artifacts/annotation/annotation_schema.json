@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "properties": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "enum": [
+              "SERVICE",
+              "PLAN",
+              "DEVICE",
+              "DEVICE_COMPONENT",
+              "TECHNOLOGY",
+              "PROVIDER",
+              "LOCATION",
+              "TIME",
+              "ERROR_MESSAGE",
+              "PAYMENT_METHOD"
+            ]
+          },
+          "occurrence": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "text",
+          "label",
+          "occurrence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "needs_review": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "entities",
+    "needs_review"
+  ],
+  "additionalProperties": false
+}

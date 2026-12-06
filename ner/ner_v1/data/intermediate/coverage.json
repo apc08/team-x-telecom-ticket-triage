@@ -1,0 +1,29 @@
+[
+  {
+    "split": "train",
+    "expected": 7713,
+    "valid": 7477,
+    "failed": 236,
+    "pending": 0,
+    "exported": 7477,
+    "coverage": 0.9694023077920394
+  },
+  {
+    "split": "val",
+    "expected": 965,
+    "valid": 940,
+    "failed": 25,
+    "pending": 0,
+    "exported": 940,
+    "coverage": 0.9740932642487047
+  },
+  {
+    "split": "test",
+    "expected": 965,
+    "valid": 963,
+    "failed": 2,
+    "pending": 0,
+    "exported": 963,
+    "coverage": 0.9979274611398964
+  }
+]

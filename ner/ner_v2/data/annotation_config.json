@@ -1,0 +1,15 @@
+{
+  "annotation_version": "2.0",
+  "validator_version": "2.0",
+  "model": "openai/gpt-4o-mini",
+  "api_base_url": "https://openrouter.ai/api/v1",
+  "temperature": 0.0,
+  "max_output_tokens": 2048,
+  "prompt_sha256": "877574ac75429e43653d2b25faea0af2fe6a00566c3973a79f116c2d25e086eb",
+  "taxonomy_sha256": "e0db2594395b926a0437690e42ceb8ceed7197dd89b6a3dd0aef543f46c79009",
+  "rules_sha256": "fa90d2c640311597163c154e0579c98182fc57abe7d71c59552f5b5ca5c0b1ea",
+  "dictionaries_sha256": "e6459dca275206d9e2b40757d6770eca158c3b02207c36fd13b187e0f0c4fb78",
+  "schema_sha256": "4da0c4c814d1d09b1b62e1e7c92e3e800bfb62e830f13507276463ace10752dc",
+  "tokenizer": "microsoft/deberta-v3-base",
+  "tokenizer_sha256": "a2ddc2fb79f39875f15ddc279b79387c8e17997a251f3713fe0b0f21a86e50a6"
+}

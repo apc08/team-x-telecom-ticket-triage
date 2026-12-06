@@ -1,0 +1,10273 @@
+{
+  "hybrid": [
+    [],
+    [
+      {
+        "start": 73,
+        "end": 88,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content bundles"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Agricultural IoT"
+      }
+    ],
+    [
+      {
+        "start": 109,
+        "end": 125,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN for Business"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music and entertainment services"
+      },
+      {
+        "start": 97,
+        "end": 109,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "subscription"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smart speaker"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 42,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Caller ID"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 63,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wireless charging pad"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 59,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 54,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "calling"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "subscription services"
+      }
+    ],
+    [
+      {
+        "start": 64,
+        "end": 80,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "screen protector"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 50,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "4G LTE"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 26,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "On-Site Support"
+      },
+      {
+        "start": 53,
+        "end": 66,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "recently week"
+      },
+      {
+        "start": 99,
+        "end": 104,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content bundles"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 54,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming subscriptions"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 54,
+        "end": 66,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "P2P payments"
+      }
+    ],
+    [
+      {
+        "start": 152,
+        "end": 166,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "unlimited data"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 66,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "cloud Services"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "developer tools"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "APIs"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 54,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "featured phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 60,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "augmented reality streaming"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 73,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Application Management"
+      }
+    ],
+    [
+      {
+        "start": 98,
+        "end": 103,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 43,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "automated bill pay"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 67,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "backup and restore service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "connectivity plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call waiting"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 71,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 42,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud DVR"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 45,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone holder"
+      },
+      {
+        "start": 83,
+        "end": 95,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "a few months"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 26,
+        "end": 37,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "text-to-pay"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 34,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VirtualPN"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 50,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "accessories"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 78,
+        "end": 87,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 60,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wireless earbuds"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "tablet"
+      }
+    ],
+    [
+      {
+        "start": 53,
+        "end": 56,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 54,
+        "end": 65,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT integration"
+      }
+    ],
+    [
+      {
+        "start": 54,
+        "end": 76,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international SIM card"
+      }
+    ],
+    [
+      {
+        "start": 83,
+        "end": 97,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming plan"
+      },
+      {
+        "start": 115,
+        "end": 121,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "months"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 45,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR headset"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "ID"
+      },
+      {
+        "start": 77,
+        "end": 82,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 65,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international text messaging plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "camera lens"
+      }
+    ],
+    [
+      {
+        "start": 88,
+        "end": 93,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wi-Fi"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 74,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data-only plans"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 60,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile accessory"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling card"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Argentina"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "augmented reality streaming"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 43,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international plan"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 53,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Collaboration Tools"
+      },
+      {
+        "start": 79,
+        "end": 91,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 54,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "biometric payments"
+      }
+    ],
+    [
+      {
+        "start": 96,
+        "end": 101,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 164,
+        "end": 169,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 53,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Device protection plan"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device monitoring"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international voicemail"
+      }
+    ],
+    [
+      {
+        "start": 90,
+        "end": 97,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "charger"
+      },
+      {
+        "start": 105,
+        "end": 110,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone case"
+      },
+      {
+        "start": 59,
+        "end": 63,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "card"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 84,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music streaming service"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 44,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 73,
+        "end": 85,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone holder"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 83,
+        "end": 94,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mint Mobile"
+      }
+    ],
+    [
+      {
+        "start": 66,
+        "end": 83,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call conferencing"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 60,
+        "end": 83,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music streaming service"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mint Mobile"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 36,
+        "end": 48,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 56,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling plan"
+      }
+    ],
+    [
+      {
+        "start": 73,
+        "end": 85,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "calling plan"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "online payments"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "individual plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 28,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "parental controls"
+      },
+      {
+        "start": 56,
+        "end": 70,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT connectivity solutions"
+      }
+    ],
+    [
+      {
+        "start": 78,
+        "end": 91,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 66,
+        "end": 73,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "premium"
+      }
+    ],
+    [
+      {
+        "start": 77,
+        "end": 85,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "SIM card"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "SIM card"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 38,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "security services"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming plan"
+      },
+      {
+        "start": 73,
+        "end": 78,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "biometric payments"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Trade-In Program"
+      },
+      {
+        "start": 71,
+        "end": 89,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "replacement device"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "automated phone system"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 79,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT Cloud Services"
+      },
+      {
+        "start": 145,
+        "end": 163,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smart home devices"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN server"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 82,
+        "end": 106,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music streaming services"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 60,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Hotspot Plan"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 85,
+        "end": 90,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 63,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mint Mobile"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 46,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 46,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 49,
+        "end": 67,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Remote Diagnostics"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voicemail transcription"
+      },
+      {
+        "start": 73,
+        "end": 82,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 116,
+        "end": 142,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smart home security system"
+      }
+    ],
+    [
+      {
+        "start": 37,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 175,
+        "end": 191,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "screen protector"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "service credits"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device"
+      }
+    ],
+    [
+      {
+        "start": 28,
+        "end": 31,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      },
+      {
+        "start": 32,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "integration"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 67,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot plan"
+      }
+    ],
+    [
+      {
+        "start": 92,
+        "end": 107,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content bundles"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 43,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone grips"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud-based PBX"
+      }
+    ],
+    [
+      {
+        "start": 76,
+        "end": 79,
+        "text": "$20",
+        "label": "MONEY",
+        "sources": [
+          "regex"
+        ]
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 41,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "4G LTE"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "forums"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 50,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Pay-as-you-go plan"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "cloud storage"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Secure File Sharing"
+      },
+      {
+        "start": 96,
+        "end": 101,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device insurance"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 49,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "GPS"
+      }
+    ],
+    [
+      {
+        "start": 230,
+        "end": 235,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 51,
+        "end": 70,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Hotspot Plan"
+      },
+      {
+        "start": 91,
+        "end": 103,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "prepaid plan"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voicemail"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 64,
+        "end": 69,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 82,
+        "end": 87,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "country"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device setup services"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 31,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location-based emergency services"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 64,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 116,
+        "end": 129,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "existing plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT data storage"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 62,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT edge computing services"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 68,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 27,
+        "end": 39,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 60,
+        "end": 87,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling rates"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Backup for Business"
+      }
+    ],
+    [
+      {
+        "start": 37,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "headphones"
+      }
+    ],
+    [
+      {
+        "start": 79,
+        "end": 81,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "5G"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 26,
+        "end": 42,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "eSports coverage"
+      }
+    ],
+    [
+      {
+        "start": 45,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "apps"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 151,
+        "end": 167,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location sharing"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 60,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Entertainment and productivity apps"
+      },
+      {
+        "start": 97,
+        "end": 102,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "optimized phone"
+      },
+      {
+        "start": 74,
+        "end": 80,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "screen"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 48,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "minutes-based plan"
+      }
+    ],
+    [
+      {
+        "start": 37,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 100,
+        "end": 105,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 132,
+        "end": 137,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 131,
+        "end": 135,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "week"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 26,
+        "end": 42,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Trade-In Program"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "start": 60,
+        "end": 65,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 52,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wearable accessories"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 50,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "payment plan"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 42,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "trade-in program"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "a week ago"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 31,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone grips"
+      },
+      {
+        "start": 86,
+        "end": 98,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 56,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone case subscription"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 44,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Secure File Sharing"
+      }
+    ],
+    [
+      {
+        "start": 83,
+        "end": 88,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 63,
+        "end": 75,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "bundled plan"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "tracking"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 45,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "contactless payments"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 43,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 154,
+        "end": 159,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice"
+      },
+      {
+        "start": 160,
+        "end": 162,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "to"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "text"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 36,
+        "end": 58,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "health tracking device"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mint Mobile"
+      }
+    ],
+    [
+      {
+        "start": 66,
+        "end": 69,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      },
+      {
+        "start": 105,
+        "end": 118,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "personal plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice and data plans"
+      }
+    ],
+    [
+      {
+        "start": 76,
+        "end": 94,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smart home devices"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 52,
+        "end": 69,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device management"
+      }
+    ],
+    [
+      {
+        "start": 80,
+        "end": 83,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 47,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "protection plan"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT connectivity solutions"
+      },
+      {
+        "start": 82,
+        "end": 103,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      }
+    ],
+    [
+      {
+        "start": 100,
+        "end": 105,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 204,
+        "end": 209,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wireless charging pads"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "visual voicemail"
+      }
+    ],
+    [
+      {
+        "start": 186,
+        "end": 198,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 210,
+        "end": 213,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "eco"
+      },
+      {
+        "start": 213,
+        "end": 222,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "-friendly"
+      },
+      {
+        "start": 223,
+        "end": 228,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plans"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT Developer Tools"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 75,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international call forwarding"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 76,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "featured phone"
+      }
+    ],
+    [
+      {
+        "start": 51,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "payment"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [
+      {
+        "start": 74,
+        "end": 78,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 35,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartwatch"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 47,
+        "end": 66,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Collaboration Tools"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data roaming plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR accessories"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "visual voicemail"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 48,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot plan"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 71,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Hotspot Plan"
+      }
+    ],
+    [
+      {
+        "start": 53,
+        "end": 58,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [
+      {
+        "start": 78,
+        "end": 90,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 129,
+        "end": 135,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "screen"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 72,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "File Sharing service"
+      },
+      {
+        "start": 51,
+        "end": 63,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 75,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "online account management portal"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 74,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international text messaging plan"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 66,
+        "end": 88,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "gaming-optimized phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 47,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "connectivity plan"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 63,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Machine Learning"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 80,
+        "end": 89,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "paperless"
+      }
+    ],
+    [
+      {
+        "start": 63,
+        "end": 74,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [
+      {
+        "start": 69,
+        "end": 74,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "error"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 61,
+        "end": 82,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 49,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming-optimized plan"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 69,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data usage"
+      },
+      {
+        "start": 92,
+        "end": 96,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 40,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Bluetooth"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "speakers"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      },
+      {
+        "start": 103,
+        "end": 115,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 71,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR"
+      },
+      {
+        "start": 49,
+        "end": 51,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "AR"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Paris"
+      }
+    ],
+    [
+      {
+        "start": 24,
+        "end": 38,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 43,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international phone insurance"
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 52,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 67,
+        "end": 88,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "texting"
+      }
+    ],
+    [
+      {
+        "start": 83,
+        "end": 111,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "cloud collaboration platform"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 74,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "fitness tracking features"
+      },
+      {
+        "start": 81,
+        "end": 96,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 39,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT Support Services"
+      },
+      {
+        "start": 83,
+        "end": 95,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "service plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "conference calling feature"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Automatic Sync"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "messaging plan"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 70,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming services"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      },
+      {
+        "start": 54,
+        "end": 77,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "virtual private network"
+      },
+      {
+        "start": 79,
+        "end": 82,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 44,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Smphone projector"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "premium support"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mount"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device insurance"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 109,
+        "end": 116,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "account activity monitoring"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device insurance"
+      },
+      {
+        "start": 74,
+        "end": 79,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 67,
+        "end": 79,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 113,
+        "end": 116,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 45,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "contactless payments"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 52,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "gaming controller"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 50,
+        "end": 63,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 63,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "5G"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT connectivity solutions"
+      }
+    ],
+    [
+      {
+        "start": 47,
+        "end": 74,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot capabilities"
+      },
+      {
+        "start": 81,
+        "end": 94,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business plan"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 43,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 49,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "connectivity plan"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling card"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data bundles"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "student plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "24/7 phone support"
+      },
+      {
+        "start": 82,
+        "end": 84,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "my"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 38,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "In-Store Support"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 84,
+        "end": 93,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 100,
+        "end": 105,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR advertising"
+      },
+      {
+        "start": 84,
+        "end": 86,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "my"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 70,
+        "end": 74,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 60,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Collaboration"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 45,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data management plan"
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "apps"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 26,
+        "end": 39,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wi-Fi calling"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call forwarding"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming bundles"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 52,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 74,
+        "end": 83,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 41,
+        "end": 51,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR headset"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 46,
+        "end": 54,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "payments"
+      },
+      {
+        "start": 80,
+        "end": 97,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "suspended service"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 53,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 44,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Automatic Sync"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 36,
+        "end": 63,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data passport"
+      },
+      {
+        "start": 74,
+        "end": 83,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "24 hours"
+      }
+    ],
+    [
+      {
+        "start": 57,
+        "end": 71,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "vo voicemail"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 52,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot plan"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 24,
+        "end": 27,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming bundles"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 35,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "headphones"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 60,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Augmented Reality glasses"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 56,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data passport"
+      }
+    ],
+    [
+      {
+        "start": 85,
+        "end": 90,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 39,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last month"
+      },
+      {
+        "start": 148,
+        "end": 171,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data plan"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 26,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "accessibility support services"
+      }
+    ],
+    [
+      {
+        "start": 69,
+        "end": 101,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "sports and entertainment package"
+      }
+    ],
+    [
+      {
+        "start": 51,
+        "end": 60,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data pass"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 77,
+        "end": 99,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "the payment has failed"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 61,
+        "end": 65,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 55,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "individual data plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 96,
+        "end": 107,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 51,
+        "end": 68,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content filtering"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone plan"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Trade-In Program"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 75,
+        "end": 84,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 86,
+        "end": 99,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 55,
+        "end": 64,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "text messaging service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 43,
+        "end": 75,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data backup and restore services"
+      },
+      {
+        "start": 87,
+        "end": 99,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Collaboration"
+      }
+    ],
+    [
+      {
+        "start": 78,
+        "end": 83,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "headphones"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot plan"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 44,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "digital gift cards"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 77,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Shared Data Plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 37,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile tethering"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 38,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile"
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "payments"
+      },
+      {
+        "start": 80,
+        "end": 84,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 43,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone case"
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "card"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 80,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music and entertainment services"
+      },
+      {
+        "start": 87,
+        "end": 92,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "customized plan"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming"
+      },
+      {
+        "start": 60,
+        "end": 68,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "packages"
+      }
+    ],
+    [
+      {
+        "start": 75,
+        "end": 81,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "eBooks"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "audiobooks"
+      },
+      {
+        "start": 105,
+        "end": 108,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "app"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 67,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 43,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone holders"
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 74,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile broadband"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Gaming"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content filtering"
+      },
+      {
+        "start": 56,
+        "end": 67,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 87,
+        "end": 92,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "error"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "online gaming service"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device insurance"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "account activity monitoring"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 36,
+        "end": 62,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service integration"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT edge computing services"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [
+      {
+        "start": 66,
+        "end": 69,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [
+      {
+        "start": 37,
+        "end": 50,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 37,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "bundled plan"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 71,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice and text plan"
+      }
+    ],
+    [
+      {
+        "start": 97,
+        "end": 100,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 37,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      },
+      {
+        "start": 51,
+        "end": 79,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international text messaging"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 56,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 56,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 95,
+        "end": 108,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 93,
+        "end": 102,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone holder"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 49,
+        "end": 62,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "visual voicemail"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 60,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      },
+      {
+        "start": 76,
+        "end": 97,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      }
+    ],
+    [
+      {
+        "start": 45,
+        "end": 50,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 124,
+        "end": 128,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Siri"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Assistant"
+      }
+    ],
+    [
+      {
+        "start": 149,
+        "end": 159,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "a few days"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wi-Fi"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 31,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud-based services"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Trade-In Program"
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 31,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content partnerships"
+      }
+    ],
+    [
+      {
+        "start": 74,
+        "end": 85,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 40,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile VPN"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "yesterday"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 38,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 109,
+        "end": 130,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "entertainment devices"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Postpaid plan"
+      }
+    ],
+    [
+      {
+        "start": 54,
+        "end": 73,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT Developer Tools"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 38,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "usage monitoring"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 71,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling and texting plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 29,
+        "end": 44,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device tracking"
+      },
+      {
+        "start": 74,
+        "end": 79,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "online support portal"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Backup for Business"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Storage"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Machine Learning"
+      },
+      {
+        "start": 172,
+        "end": 184,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "problem with"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 52,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data plan"
+      }
+    ],
+    [
+      {
+        "start": 69,
+        "end": 81,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 136,
+        "end": 158,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "no internet connection"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 49,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming-optimized plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wireless charging pads"
+      }
+    ],
+    [
+      {
+        "start": 55,
+        "end": 71,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Tiered Data Plan"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "cloud security"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "GPS navigation"
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "tablet"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location-based advertising"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 77,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "language translation service"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "start": 124,
+        "end": 129,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 71,
+        "end": 74,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      },
+      {
+        "start": 98,
+        "end": 110,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 139,
+        "end": 150,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [
+      {
+        "start": 71,
+        "end": 76,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 45,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Japan"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "next month"
+      },
+      {
+        "start": 84,
+        "end": 111,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data passport"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 28,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      }
+    ],
+    [
+      {
+        "start": 38,
+        "end": 43,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 41,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud DVR"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 73,
+        "end": 78,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 50,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Unlimited Data plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international phone insurance"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 70,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming service"
+      }
+    ],
+    [
+      {
+        "start": 117,
+        "end": 141,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data plans"
+      }
+    ],
+    [
+      {
+        "start": 87,
+        "end": 100,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      },
+      {
+        "start": 131,
+        "end": 136,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 31,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile accessory"
+      },
+      {
+        "start": 92,
+        "end": 98,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 88,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data package"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 56,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 34,
+        "end": 62,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "unlimited talk and text plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT network management"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 73,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "backup plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 49,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Wi-Fi plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 45,
+        "end": 48,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "GPS"
+      },
+      {
+        "start": 66,
+        "end": 71,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 96,
+        "end": 109,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "charging port"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 76,
+        "end": 89,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT solutions"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 42,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "AI"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 154,
+        "end": 169,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "eSports package"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 48,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data plan"
+      }
+    ],
+    [
+      {
+        "start": 64,
+        "end": 86,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international SIM card"
+      },
+      {
+        "start": 148,
+        "end": 157,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "best plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile VirtualPN"
+      },
+      {
+        "start": 84,
+        "end": 95,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "kill switch"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 32,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Add-ons"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 84,
+        "end": 89,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 65,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call management services"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "biometric payments"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 60,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data usage"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 43,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile cloud plans"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 65,
+        "end": 70,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 64,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international plan"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 59,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 73,
+        "end": 78,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "language translation services"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "English"
+      },
+      {
+        "start": 116,
+        "end": 123,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Spanish"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 52,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "fitness tracker"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "charging cable"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 47,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT platform"
+      }
+    ],
+    [
+      {
+        "start": 47,
+        "end": 71,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call management services"
+      }
+    ],
+    [
+      {
+        "start": 92,
+        "end": 97,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 56,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wearable device"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 74,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "customized plan"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 54,
+        "end": 56,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "5G"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 78,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "entertainment and productivity apps"
+      },
+      {
+        "start": 85,
+        "end": 90,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile P2P payments"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 87,
+        "end": 100,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      },
+      {
+        "start": 111,
+        "end": 116,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wi-Fi"
+      }
+    ],
+    [
+      {
+        "start": 51,
+        "end": 65,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 48,
+        "end": 67,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wireless headphones"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 46,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "student plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling card"
+      },
+      {
+        "start": 79,
+        "end": 104,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international access code"
+      }
+    ],
+    [
+      {
+        "start": 83,
+        "end": 92,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud DVR"
+      }
+    ],
+    [
+      {
+        "start": 90,
+        "end": 104,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "geofencing app"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Backup for Business"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 66,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 45,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 27,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 52,
+        "end": 77,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wearable device insurance"
+      },
+      {
+        "start": 173,
+        "end": 178,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 81,
+        "end": 102,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice and data bundle"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Data Rollover Plan"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "home automation system"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smart speaker"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 41,
+        "end": 53,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Backup"
+      }
+    ],
+    [
+      {
+        "start": 84,
+        "end": 105,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "subscription services"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 81,
+        "end": 91,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 52,
+        "end": 71,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 43,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Augmented Reality glasses"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 51,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 65,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile TV service"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 28,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 56,
+        "end": 88,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "sports and entertainment content"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 44,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Gaming"
+      }
+    ],
+    [
+      {
+        "start": 70,
+        "end": 76,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 24,
+        "end": 34,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      }
+    ],
+    [
+      {
+        "start": 51,
+        "end": 78,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "account activity monitoring"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 55,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international SIM card"
+      },
+      {
+        "start": 109,
+        "end": 114,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming plan"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international text messaging plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile hotspot"
+      }
+    ],
+    [
+      {
+        "start": 63,
+        "end": 84,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling"
+      }
+    ],
+    [
+      {
+        "start": 81,
+        "end": 95,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 34,
+        "end": 44,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "power bank"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Pay-per-use plan"
+      },
+      {
+        "start": 47,
+        "end": 59,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 74,
+        "end": 79,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 54,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT connectivity"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 89,
+        "end": 94,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 43,
+        "end": 55,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone wallet"
+      },
+      {
+        "start": 59,
+        "end": 70,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "card holder"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 58,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device insurance"
+      }
+    ],
+    [
+      {
+        "start": 76,
+        "end": 104,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "eBook and audiobook services"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 85,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location sharing feature"
+      },
+      {
+        "start": 92,
+        "end": 97,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Automatic Sync"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 28,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 67,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data roaming packs"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 56,
+        "end": 66,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Secure File Sharing"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 46,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "AR glasses"
+      },
+      {
+        "start": 64,
+        "end": 69,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 78,
+        "end": 95,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming service"
+      }
+    ],
+    [
+      {
+        "start": 95,
+        "end": 102,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "tracker"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "power bank"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 57,
+        "end": 100,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international international tethering rates"
+      }
+    ],
+    [
+      {
+        "start": 47,
+        "end": 59,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 53,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international plan"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Europe"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "gaming-optimized phone"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 43,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "family plan"
+      }
+    ],
+    [
+      {
+        "start": 28,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Text-to-pay service"
+      },
+      {
+        "start": 53,
+        "end": 65,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 24,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data rollover plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "4G LTE"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 56,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data bundles"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartartphone projectors"
+      }
+    ],
+    [
+      {
+        "start": 64,
+        "end": 77,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 70,
+        "end": 84,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming bundle"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 52,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 38,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Japan"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 140,
+        "end": 145,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Japan"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 76,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "backup and restore feature"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Photo Storage"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 43,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international plan"
+      },
+      {
+        "start": 72,
+        "end": 78,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Europe"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 63,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Secure File Sharing"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 55,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "streaming plan"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content partnerships"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      },
+      {
+        "start": 168,
+        "end": 173,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "today"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 40,
+        "end": 46,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "tablet"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wearable accessories"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 45,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "featured phone"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 62,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wireless earbuds"
+      },
+      {
+        "start": 71,
+        "end": 76,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 45,
+        "end": 65,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable accessories"
+      },
+      {
+        "start": 102,
+        "end": 112,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartwatch"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 96,
+        "end": 111,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "content bundles"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Music Streaming"
+      },
+      {
+        "start": 87,
+        "end": 99,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile phone"
+      },
+      {
+        "start": 112,
+        "end": 124,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location data"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 32,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 76,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling plan"
+      }
+    ],
+    [
+      {
+        "start": 57,
+        "end": 68,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 45,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 46,
+        "end": 53,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 39,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone case"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "card"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 43,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice plan"
+      }
+    ],
+    [
+      {
+        "start": 53,
+        "end": 64,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 72,
+        "end": 86,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR headset"
+      },
+      {
+        "start": 58,
+        "end": 71,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 80,
+        "end": 101,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location-based alerts"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [
+      {
+        "start": 57,
+        "end": 66,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Pay-Per-Use Data Plan"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "language translation services"
+      },
+      {
+        "start": 115,
+        "end": 122,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "English"
+      },
+      {
+        "start": 126,
+        "end": 133,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Spanish"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wearable device"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 85,
+        "end": 94,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 78,
+        "end": 87,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "countries"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 41,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "secure messaging"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 29,
+        "end": 55,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Device Management ("
+      },
+      {
+        "start": 56,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "DM)"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 50,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device"
+      }
+    ],
+    [
+      {
+        "start": 47,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voicemail"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "location-based alerts"
+      },
+      {
+        "start": 54,
+        "end": 59,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming plan"
+      }
+    ],
+    [
+      {
+        "start": 54,
+        "end": 66,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Backup"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 83,
+        "end": 94,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mint Mobile"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 77,
+        "end": 95,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Samsung Galaxy S21"
+      },
+      {
+        "start": 277,
+        "end": 282,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 60,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call management services"
+      },
+      {
+        "start": 82,
+        "end": 86,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      }
+    ],
+    [
+      {
+        "start": 143,
+        "end": 148,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 55,
+        "end": 67,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 68,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice calling and messaging service"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile data backup"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 73,
+        "end": 87,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR advertising"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 61,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice and text messaging plans"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 59,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "earbuds"
+      }
+    ],
+    [
+      {
+        "start": 109,
+        "end": 115,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "laptop"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VR"
+      },
+      {
+        "start": 47,
+        "end": 49,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "AR"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 34,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 60,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling app"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 52,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      },
+      {
+        "start": 55,
+        "end": 66,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "camera lens"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 61,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "home internet device"
+      },
+      {
+        "start": 109,
+        "end": 130,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      },
+      {
+        "start": 135,
+        "end": 139,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data"
+      },
+      {
+        "start": 188,
+        "end": 203,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "global coverage"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 57,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling plan"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "parental controls"
+      },
+      {
+        "start": 59,
+        "end": 70,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 45,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smartphone"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 37,
+        "end": 63,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data roaming"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 57,
+        "end": 72,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "wearable device"
+      }
+    ],
+    [
+      {
+        "start": 48,
+        "end": 59,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [
+      {
+        "start": 57,
+        "end": 66,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "audiobook"
+      },
+      {
+        "start": 148,
+        "end": 166,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "account method isn"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "t accepted"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international coverage"
+      },
+      {
+        "start": 57,
+        "end": 62,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "rates"
+      }
+    ],
+    [
+      {
+        "start": 203,
+        "end": 208,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 74,
+        "end": 88,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "blockchain services"
+      },
+      {
+        "start": 63,
+        "end": 72,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 49,
+        "end": 60,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 51,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 107,
+        "end": 116,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      },
+      {
+        "start": 124,
+        "end": 129,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 70,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile security plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "smart thermostat"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 63,
+        "end": 74,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "credit card"
+      }
+    ],
+    [
+      {
+        "start": 65,
+        "end": 81,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "secure messaging"
+      }
+    ],
+    [
+      {
+        "start": 67,
+        "end": 90,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service provider"
+      }
+    ],
+    [
+      {
+        "start": 61,
+        "end": 64,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 65,
+        "end": 76,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "P2P payment"
+      }
+    ],
+    [
+      {
+        "start": 62,
+        "end": 70,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "controls"
+      },
+      {
+        "start": 101,
+        "end": 118,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile TV service"
+      }
+    ],
+    [
+      {
+        "start": 28,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "music and entertainment service"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 50,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "controllers"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 59,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile TV service"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 112,
+        "end": 124,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "invalid card"
+      }
+    ],
+    [
+      {
+        "start": 71,
+        "end": 82,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 43,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 47,
+        "end": 50,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "automated bill pay"
+      }
+    ],
+    [
+      {
+        "start": 56,
+        "end": 68,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone device"
+      }
+    ],
+    [
+      {
+        "start": 64,
+        "end": 77,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 64,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "sports and entertainment packages"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 40,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "handset"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device tracking"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Backup for Business"
+      },
+      {
+        "start": 125,
+        "end": 145,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "cloud backup service"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call forwarding"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 58,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device accessories"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "headphones"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 88,
+        "end": 93,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 134,
+        "end": 140,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "method"
+      },
+      {
+        "start": 144,
+        "end": 151,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "invalid"
+      }
+    ],
+    [
+      {
+        "start": 100,
+        "end": 105,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 51,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "QR code payments"
+      },
+      {
+        "start": 127,
+        "end": 145,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "transaction failed"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile VPN"
+      },
+      {
+        "start": 55,
+        "end": 66,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "kill switch"
+      },
+      {
+        "start": 163,
+        "end": 168,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wi-Fi"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 53,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT edge computing services"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 27,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "conference calling"
+      },
+      {
+        "start": 56,
+        "end": 65,
+        "label": "TIME",
+        "sources": [
+          "deberta"
+        ],
+        "text": "last week"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 46,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "gaming accessory"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 34,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data roaming plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 43,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "P2P payment"
+      }
+    ],
+    [
+      {
+        "start": 146,
+        "end": 157,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call failed"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Application Management (MAM)"
+      }
+    ],
+    [
+      {
+        "start": 65,
+        "end": 70,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 110,
+        "end": 115,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 141,
+        "end": 157,
+        "label": "ERROR_MESSAGE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Invalid declined"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 86,
+        "end": 90,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "card"
+      }
+    ],
+    [
+      {
+        "start": 71,
+        "end": 76,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 113,
+        "end": 126,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union service"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "individual plan"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 61,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "tethering"
+      }
+    ],
+    [
+      {
+        "start": 59,
+        "end": 63,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "OLED"
+      },
+      {
+        "start": 68,
+        "end": 71,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "LCD"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 166,
+        "end": 171,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 57,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "online account management portal"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 57,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      },
+      {
+        "start": 127,
+        "end": 140,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "charging port"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 31,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "handset insurance"
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 155,
+        "end": 169,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "insurance plan"
+      }
+    ],
+    [
+      {
+        "start": 24,
+        "end": 39,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wearable device"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "label": "DEVICE_COMPONENT",
+        "sources": [
+          "deberta"
+        ],
+        "text": "battery"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business plan"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business plan"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data plan"
+      }
+    ],
+    [
+      {
+        "start": 73,
+        "end": 80,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "sharing"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 83,
+        "end": 106,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "virtual private network"
+      },
+      {
+        "start": 108,
+        "end": 111,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 54,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Pay-Per-Use Data Plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 62,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business-grade messaging service"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 49,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "health and fitness apps"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 54,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 65,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data bundles"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 45,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT data plans"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 27,
+        "end": 45,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming protection"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "prepaid data plan"
+      }
+    ],
+    [
+      {
+        "start": 28,
+        "end": 66,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling and texting plan"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 57,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device protection plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 46,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Pay-Per-Use Data Plan"
+      }
+    ],
+    [
+      {
+        "start": 83,
+        "end": 95,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Agricultural IoT"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 44,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "fitness tracker"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 37,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "handset"
+      }
+    ],
+    [
+      {
+        "start": 50,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 86,
+        "end": 108,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "game streaming service"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile Wi-Fi plan"
+      },
+      {
+        "start": 48,
+        "end": 60,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 42,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "connectivity plan"
+      }
+    ],
+    [
+      {
+        "start": 111,
+        "end": 122,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      },
+      {
+        "start": 195,
+        "end": 199,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "plan"
+      },
+      {
+        "start": 211,
+        "end": 232,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming"
+      }
+    ],
+    [
+      {
+        "start": 46,
+        "end": 74,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data-only plan"
+      },
+      {
+        "start": 156,
+        "end": 161,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data package"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "family plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 33,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "UK"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "France"
+      },
+      {
+        "start": 47,
+        "end": 54,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Germany"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 29,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "handset insurance"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 46,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT Device Management"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming add-ons"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "video streaming service"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "subscription plan"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Mobile TV"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 51,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT plan"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 73,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "texting"
+      },
+      {
+        "start": 91,
+        "end": 105,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 57,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 58,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device accessories"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "headphones"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 29,
+        "end": 55,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international roaming pack"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 54,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Cloud Music Streaming"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 53,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice and text plans"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 53,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "monthly plan"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 44,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [
+      {
+        "start": 43,
+        "end": 53,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "monitoring"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 44,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Unlimited Data plan"
+      },
+      {
+        "start": 50,
+        "end": 62,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 30,
+        "end": 33,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 48,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Virtual Private Network"
+      },
+      {
+        "start": 50,
+        "end": 53,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "VPN"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 55,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "home internet device"
+      }
+    ],
+    [
+      {
+        "start": 57,
+        "end": 62,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 83,
+        "end": 92,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "assistant"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 63,
+        "end": 91,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international data-only plan"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming bundle"
+      }
+    ],
+    [
+      {
+        "start": 39,
+        "end": 47,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Bill Pay"
+      }
+    ],
+    [
+      {
+        "start": 81,
+        "end": 99,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business messaging"
+      }
+    ],
+    [
+      {
+        "start": 94,
+        "end": 109,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "protection plan"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT plans"
+      }
+    ],
+    [
+      {
+        "start": 74,
+        "end": 89,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "protection plan"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 54,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT data plans"
+      },
+      {
+        "start": 101,
+        "end": 112,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT devices"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 47,
+        "end": 71,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT integration services"
+      },
+      {
+        "start": 96,
+        "end": 119,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service provider"
+      },
+      {
+        "start": 133,
+        "end": 136,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 34,
+        "end": 56,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device repair services"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "PAYMENT_METHOD",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile payments"
+      }
+    ],
+    [
+      {
+        "start": 37,
+        "end": 50,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile device"
+      }
+    ],
+    [
+      {
+        "start": 37,
+        "end": 42,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "label": "LOCATION",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Japan"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 38,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Wi-Fi"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 50,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "connectivity plan"
+      },
+      {
+        "start": 79,
+        "end": 101,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international coverage"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "roaming"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 52,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Trade-In Program"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "voice plan"
+      }
+    ],
+    [
+      {
+        "start": 24,
+        "end": 41,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "call conferencing"
+      }
+    ],
+    [
+      {
+        "start": 72,
+        "end": 92,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT managed services"
+      },
+      {
+        "start": 98,
+        "end": 110,
+        "label": "PROVIDER",
+        "sources": [
+          "deberta"
+        ],
+        "text": "Union Mobile"
+      },
+      {
+        "start": 167,
+        "end": 170,
+        "label": "TECHNOLOGY",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "encryption"
+      },
+      {
+        "start": 221,
+        "end": 240,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "secure data storage"
+      }
+    ],
+    [
+      {
+        "start": 55,
+        "end": 64,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "messaging"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 63,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international calling and texting plan"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 53,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device protection plan"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 50,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "mobile service"
+      }
+    ],
+    [
+      {
+        "start": 65,
+        "end": 89,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "TV programming schedules"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 35,
+        "end": 45,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "IoT device"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 33,
+        "end": 54,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "international bundles"
+      }
+    ],
+    [],
+    [
+      {
+        "start": 34,
+        "end": 58,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "business-grade data plan"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 48,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "fitness tracker"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 47,
+        "label": "PLAN",
+        "sources": [
+          "deberta"
+        ],
+        "text": "device protection plan"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "phone"
+      }
+    ],
+    [
+      {
+        "start": 101,
+        "end": 113,
+        "label": "SERVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "calendar app"
+      }
+    ],
+    [
+      {
+        "start": 45,
+        "end": 53,
+        "label": "DEVICE",
+        "sources": [
+          "deberta"
+        ],
+        "text": "SIM card"
+      }
+    ]
+  ]
+}

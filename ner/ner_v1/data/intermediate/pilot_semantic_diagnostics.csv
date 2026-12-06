@@ -1,0 +1,25 @@
+kind,reason,events,utterances
+accepted_after_feedback,ambiguous overlap with 'international messaging',2,2
+accepted_after_feedback,generic or ineligible ERROR_MESSAGE,5,5
+accepted_after_feedback,generic or ineligible ISSUE,60,59
+accepted_after_feedback,generic or ineligible LOCATION,10,10
+accepted_after_feedback,generic or ineligible PAYMENT_METHOD,1,1
+accepted_after_feedback,hypothetical or denied symptom,6,6
+accepted_after_feedback,request instead of observed symptom,2,2
+accepted_after_feedback,unperformed or suggested action,3,3
+error,ambiguous overlap with 'Union Mobile service',3,1
+error,ambiguous overlap with 'international messaging',5,3
+error,exclude embedded regex value,6,2
+error,generic or ineligible ERROR_MESSAGE,19,10
+error,generic or ineligible ISSUE,71,63
+error,generic or ineligible LOCATION,10,10
+error,generic or ineligible PAYMENT_METHOD,1,1
+error,hypothetical or denied symptom,8,8
+error,request instead of observed symptom,2,2
+error,unperformed or suggested action,4,4
+fix,semantic: reserve regex value,21,19
+fix,semantic: restore negation or inability,1,1
+fix,semantic: retain complete mention,7,7
+fix,semantic: retain essential event complement,12,11
+fix,semantic: separate meaningful event and object,1,1
+fix,semantic: separate regex value,14,9

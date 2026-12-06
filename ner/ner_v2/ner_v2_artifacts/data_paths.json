@@ -1,0 +1,6 @@
+{
+  "train": "/kaggle/input/datasets/lizofeta/ner-mts-2/processed/train.jsonl",
+  "val": "/kaggle/input/datasets/lizofeta/ner-mts-2/processed/val.jsonl",
+  "test": "/kaggle/input/datasets/lizofeta/ner-mts-2/processed/test.jsonl",
+  "annotation": "/kaggle/input/datasets/lizofeta/ner-mts-2/annotation"
+}

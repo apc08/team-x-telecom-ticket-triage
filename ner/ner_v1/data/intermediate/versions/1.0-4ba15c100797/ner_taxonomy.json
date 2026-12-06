@@ -1,0 +1,221 @@
+{
+  "version": "1.0",
+  "language": "en",
+  "classes": [
+    {
+      "label": "DEVICE",
+      "definition": "A device, accessory or SIM product",
+      "examples": [
+        "Samsung Galaxy S21",
+        "SIM card",
+        "phone"
+      ],
+      "negative": "SIM tray",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "DEVICE_COMPONENT",
+      "definition": "A physical part of a device",
+      "examples": [
+        "screen",
+        "charging port",
+        "SIM tray"
+      ],
+      "negative": "charger",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "SERVICE",
+      "definition": "A telecom or digital service or feature",
+      "examples": [
+        "international voicemail",
+        "Wi-Fi calling",
+        "SIM activation"
+      ],
+      "negative": "Wi-Fi standard",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "PLAN",
+      "definition": "A named or generic service plan, package or subscription",
+      "examples": [
+        "Mobile Hotspot Plan",
+        "data plan",
+        "protection plan"
+      ],
+      "negative": "plan to travel",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "APPLICATION",
+      "definition": "An application or software product",
+      "examples": [
+        "messaging app",
+        "Fortnite"
+      ],
+      "negative": "call forwarding",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "TECHNOLOGY",
+      "definition": "A technology, protocol or technical standard",
+      "examples": [
+        "4G LTE",
+        "Bluetooth",
+        "VPN"
+      ],
+      "negative": "Union VPN subscription",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "ISSUE",
+      "definition": "A specific symptom or failure the speaker actually observes",
+      "examples": [
+        "calls keep dropping",
+        "not charging"
+      ],
+      "negative": "some issues",
+      "annotation": [
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "ERROR_MESSAGE",
+      "definition": "Literal error text or an identifiable error code",
+      "examples": [
+        "Error 404",
+        "server not found"
+      ],
+      "negative": "an error message",
+      "annotation": [
+        "regex",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "TIME",
+      "definition": "A date, time, duration or deadline",
+      "examples": [
+        "last week",
+        "for two days"
+      ],
+      "negative": "a few times",
+      "annotation": [
+        "regex",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "LOCATION",
+      "definition": "A named geographic location",
+      "examples": [
+        "Japan",
+        "Canada",
+        "Europe"
+      ],
+      "negative": "my area",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "MONEY",
+      "definition": "An amount including an explicit currency",
+      "examples": [
+        "$30",
+        "50 dollars"
+      ],
+      "negative": "account number 123456",
+      "annotation": [
+        "regex",
+        "llm"
+      ],
+      "inference": "regex"
+    },
+    {
+      "label": "QUANTITY",
+      "definition": "A numeric resource or technical measurement with its unit",
+      "examples": [
+        "5GB",
+        "500MB",
+        "100 Mbps"
+      ],
+      "negative": "5G network",
+      "annotation": [
+        "regex",
+        "llm"
+      ],
+      "inference": "regex"
+    },
+    {
+      "label": "PROVIDER",
+      "definition": "A named network operator or service provider",
+      "examples": [
+        "Mint Mobile",
+        "Union Mobile"
+      ],
+      "negative": "my provider",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "PAYMENT_METHOD",
+      "definition": "An instrument or technology used for payment",
+      "examples": [
+        "contactless payments",
+        "credit card"
+      ],
+      "negative": "my bill",
+      "annotation": [
+        "dictionary",
+        "llm"
+      ],
+      "inference": "deberta"
+    },
+    {
+      "label": "TROUBLESHOOTING_ACTION",
+      "definition": "An attempted or completed action to address a fault",
+      "examples": [
+        "restarting",
+        "clearing my cache"
+      ],
+      "negative": "should I restart",
+      "annotation": [
+        "llm"
+      ],
+      "inference": "deberta"
+    }
+  ]
+}
