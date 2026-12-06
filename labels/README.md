@@ -4,9 +4,9 @@
 
 - `labeled_intent_sentiment_urgency.csv` - v1, `openai/gpt-4o-mini`, 12 intent / 33 sub-intent, ноутбук `Intent_sentiment_urgency_labellng.ipynb`.
 - `updated_labeled_intent_sentiment_urgency.csv` - v2, `openai/gpt-4o-mini`, 13 intent / 41 sub-intent, ноутбук `Updated_Intent_sentiment_urgency_labellng.ipynb`.
-- `v3/labels.csv` - v3, основная версия. Те же 9 643 текста, что в v2, модель `Qwen/Qwen4-35B-A3B-FP8`, 13 intent / 37 sub-intent. Сырые ответы модели в `v3/raw.jsonl`, сравнение с v2 в `v3/compare_v2_v3.txt`.
-- `v3/labels_nan_removed.csv` - те же метки v3 без 7 строк, где хотя бы одно поле не по таксономии. Этот файл для обучения.
-- `splits.csv` - общее разбиение train/val/test (70/15/15) для всех моделей. `splits_nan_removed.csv` - то же разбиение без 7 строк с пустыми метками, пара к `labels_nan_removed.csv`. Оба файла пишет `make_splits.py`, разбиение считается по всем 9 643 строкам. Пересчитывать его на урезанном файле нельзя: части поменяются.
+- `v3/labels.csv` - v3, базовая версия. Те же 9 643 текста, что в v2, модель `Qwen/Qwen4-35B-A3B-FP8`, 13 intent / 37 sub-intent. Сырые ответы модели в `v3/raw.jsonl`, сравнение с v2 в `v3/compare_v2_v3.txt`.
+- `splits.csv` - разбиение train/val/test (70/15/15) для `v3/labels.csv`.
+- `v3_finetuned/labels_fixed.csv` и `splits_fixed.csv` - финальная версия, ее используют все модели. Получена из `v3/labels.csv` ноутбуком `v3_finetuned/lablels_v3_&_split_finetuned.ipynb`: убраны 7 строк с пустыми метками, в `mobile_payments` запросы с issue, error или trouble переведены из `wallet_and_payment_management` в `transaction_issues`, sentiment сведен к двум классам (`negative`, `non_negative`), разбиение пересчитано со стратификацией по intent + sub_intent. Скрипты ниже воспроизводят `v3/labels.csv` и `splits.csv`, финальный шаг выполняет ноутбук.
 
 ## Что изменилось в v3
 
@@ -19,7 +19,7 @@
 
 ## Разбиение
 
-Почти-дубликаты (одинаковый текст после удаления приветствия с именем) всегда попадают в одну часть, иначе метрики на test завышаются. Стратификация по intent v3, seed 42. Train 6 810, val 1 452, test 1 381.
+Почти-дубликаты (одинаковый текст после удаления приветствия с именем) всегда попадают в одну часть, иначе метрики на test завышаются. `splits.csv`: стратификация по intent, seed 42, train 6 810, val 1 452, test 1 381. `splits_fixed.csv`: стратификация по intent + sub_intent, train 6 780, val 1 448, test 1 408.
 
 ## Как воспроизвести v3
 

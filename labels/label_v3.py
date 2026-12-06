@@ -141,10 +141,7 @@ def main():
             logging.warning("%s: %s | %s", row.conversation_id, "; ".join(problems),
                             rec.get("error") or rec["response"])
         rows.append({**row._asdict(), **labels})
-    labels = pd.DataFrame(rows)
-    labels.to_csv(out / "labels.csv", index=False)
-    # для обучения: без строк, где хотя бы одно поле не по таксономии; разбиение остается общим splits.csv
-    labels[(labels[FIELDS] != "").all(axis=1)].to_csv(out / "labels_nan_removed.csv", index=False)
+    pd.DataFrame(rows).to_csv(out / "labels.csv", index=False)
     print(f"Ответов не по таксономии: {n_invalid} из {len(data)}, подробности в {out / 'label.log'}")
 
 

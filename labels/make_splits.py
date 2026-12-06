@@ -15,7 +15,7 @@ def normalize(text):
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--labels", required=True, help="CSV с колонками conversation_id, text, intent")
-parser.add_argument("--out", required=True, help="путь к splits.csv, рядом пишется splits_nan_removed.csv")
+parser.add_argument("--out", required=True, help="куда сохранить splits.csv")
 args = parser.parse_args()
 
 df = pd.read_csv(args.labels, keep_default_na=False)
@@ -30,11 +30,7 @@ for k, (_, idx) in enumerate(folds.split(df, df["intent"], groups)):
     elif k < 6:
         split.iloc[idx] = "val"
 
-splits = pd.DataFrame({"conversation_id": df["conversation_id"], "split": split})
-splits.to_csv(args.out, index=False)
-# то же разбиение без строк с пустыми метками; пересчитывать его на урезанном файле нельзя, части поменяются
-complete = (df[["intent", "sub_intent", "sentiment", "urgency"]] != "").all(axis=1)
-splits[complete].to_csv(args.out.replace("splits.csv", "splits_nan_removed.csv"), index=False)
+pd.DataFrame({"conversation_id": df["conversation_id"], "split": split}).to_csv(args.out, index=False)
 print(split.value_counts().to_string())
 leaked = groups.groupby(split).apply(set)
 print("Общих групп train/test:", len(leaked["train"] & leaked["test"]), "train/val:", len(leaked["train"] & leaked["val"]))
