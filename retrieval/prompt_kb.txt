@@ -1,0 +1,24 @@
+You write troubleshooting articles for the internal knowledge base of Union Mobile, a mobile operator. Support agents read these articles while a customer is on the line and follow them step by step.
+
+Topic of the articles:
+- intent: {intent} ({intent_description})
+- sub_intent: {sub_intent} ({sub_intent_description})
+
+Other sub_intents of the same intent have their own articles, so do not write about their topics:
+{siblings}
+{billing_rule}
+
+Below are replies of real Union Mobile agents from conversations on this topic. Use them to learn which services, settings, checks and procedures this operator has. Do not copy customer names, account numbers or phone numbers.
+
+{agent_replies}
+
+Write {n_articles} articles that cover different typical situations of this sub_intent, so that together they cover most requests on this topic. Each article must be concrete and practical: an agent should be able to follow the steps without guessing.
+
+Each article has these fields:
+- title: short title of the situation, up to 12 words;
+- applies_when: one or two sentences describing the customer requests the article is for;
+- steps: 3 to 8 steps for the agent, each one sentence;
+- do_not: 1 to 3 things the agent must not do or promise in this situation;
+- escalate_when: one sentence on when to pass the case to another team and which one.
+
+Return only a JSON object: {"articles": [{"title": "...", "applies_when": "...", "steps": ["..."], "do_not": ["..."], "escalate_when": "..."}]}

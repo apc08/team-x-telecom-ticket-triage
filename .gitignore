@@ -3,6 +3,10 @@ data/*
 !data/*.ipynb
 telecom-conversation-corpus/
 
+# Служебные файлы генерации базы знаний
+retrieval/kb/raw*.jsonl
+retrieval/kb/*.log
+
 # Jupyter
 .ipynb_checkpoints/
 

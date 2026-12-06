@@ -1,0 +1,8 @@
+Below is an article from the support knowledge base of a mobile operator.
+
+Title: {title}
+Applies when: {applies_when}
+
+Write {n_queries} different first messages that a customer could say to a support agent at the start of a phone call, when this article is the right one to help them. Write as the customer speaks: first person, plain everyday words, one to three sentences. Make the messages differ from each other in wording and details, and do not repeat the wording of the title. Do not mention the knowledge base or the article.
+
+Return only a JSON object: {"queries": ["...", "..."]}
