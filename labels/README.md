@@ -5,7 +5,8 @@
 - `labeled_intent_sentiment_urgency.csv` - v1, `openai/gpt-4o-mini`, 12 intent / 33 sub-intent, ноутбук `Intent_sentiment_urgency_labellng.ipynb`.
 - `updated_labeled_intent_sentiment_urgency.csv` - v2, `openai/gpt-4o-mini`, 13 intent / 41 sub-intent, ноутбук `Updated_Intent_sentiment_urgency_labellng.ipynb`.
 - `v3/labels.csv` - v3, основная версия. Те же 9 643 текста, что в v2, модель `Qwen/Qwen4-35B-A3B-FP8`, 13 intent / 37 sub-intent. Сырые ответы модели в `v3/raw.jsonl`, сравнение с v2 в `v3/compare_v2_v3.txt`.
-- `splits.csv` - общее разбиение train/val/test (70/15/15) для всех моделей.
+- `v3/labels_nan_removed.csv` - те же метки v3 без 7 строк, где хотя бы одно поле не по таксономии. Этот файл для обучения.
+- `splits.csv` - общее разбиение train/val/test (70/15/15) для всех моделей. `splits_nan_removed.csv` - то же разбиение без 7 строк с пустыми метками, пара к `labels_nan_removed.csv`. Оба файла пишет `make_splits.py`, разбиение считается по всем 9 643 строкам. Пересчитывать его на урезанном файле нельзя: части поменяются.
 
 ## Что изменилось в v3
 
