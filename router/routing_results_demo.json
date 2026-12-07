@@ -1,0 +1,427 @@
+[
+  {
+    "intent": "roaming",
+    "sub_intent": "roaming_issues",
+    "sentiment": "non_negative",
+    "urgency": "high",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P1",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='roaming_issues' -> 'connectivity_and_roaming' | priority: urgency='high' -> 'P1' | escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='roaming_issues' -> 'connectivity_and_roaming'",
+        "priority: urgency='high' -> 'P1'",
+        "escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "My mobile data isn't working in roaming"
+  },
+  {
+    "intent": "sim_and_esim",
+    "sub_intent": "sim_card_service",
+    "sentiment": "non_negative",
+    "urgency": "high",
+    "routing": {
+      "queue": "sim_and_account",
+      "base_queue": "sim_and_account",
+      "priority": "P1",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='sim_card_service' -> 'sim_and_account' | priority: urgency='high' -> 'P1' | escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='sim_and_account'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='sim_card_service' -> 'sim_and_account'",
+        "priority: urgency='high' -> 'P1'",
+        "escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='sim_and_account'"
+      ]
+    },
+    "text": "I lost my SIM card"
+  },
+  {
+    "intent": "account_and_security",
+    "sub_intent": "security_and_privacy",
+    "sentiment": "non_negative",
+    "urgency": "high",
+    "routing": {
+      "queue": "security_queue",
+      "base_queue": "security_queue",
+      "priority": "P1",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority+sub_intent_override.min_priority",
+      "reason": "queue: sub_intent='security_and_privacy' -> 'security_queue' | priority: urgency='high' -> 'P1' | override: min_priority='P1' with current='P1' -> 'P1' | escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='security_queue'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='security_and_privacy' -> 'security_queue'",
+        "priority: urgency='high' -> 'P1'",
+        "override: min_priority='P1' with current='P1' -> 'P1'",
+        "escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='security_queue'"
+      ]
+    },
+    "text": "Someone logged into my account without permission"
+  },
+  {
+    "intent": "billing",
+    "sub_intent": "incorrect_charges_and_refunds",
+    "sentiment": "non_negative",
+    "urgency": "high",
+    "routing": {
+      "queue": "billing_and_payments",
+      "base_queue": "billing_and_payments",
+      "priority": "P1",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority+sub_intent_override.min_priority",
+      "reason": "queue: sub_intent='incorrect_charges_and_refunds' -> 'billing_and_payments' | priority: urgency='high' -> 'P1' | override: min_priority='P2' with current='P1' -> 'P1' | escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='billing_and_payments'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='incorrect_charges_and_refunds' -> 'billing_and_payments'",
+        "priority: urgency='high' -> 'P1'",
+        "override: min_priority='P2' with current='P1' -> 'P1'",
+        "escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='billing_and_payments'"
+      ]
+    },
+    "text": "I see a suspicious charge on my bill"
+  },
+  {
+    "intent": "billing",
+    "sub_intent": "payment_issue",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "billing_and_payments",
+      "base_queue": "billing_and_payments",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority+sub_intent_override.min_priority",
+      "reason": "queue: sub_intent='payment_issue' -> 'billing_and_payments' | priority: urgency='medium' -> 'P2' | override: min_priority='P2' with current='P2' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='billing_and_payments'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='payment_issue' -> 'billing_and_payments'",
+        "priority: urgency='medium' -> 'P2'",
+        "override: min_priority='P2' with current='P2' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='billing_and_payments'"
+      ]
+    },
+    "text": "My payment failed twice today"
+  },
+  {
+    "intent": "roaming",
+    "sub_intent": "roaming_inquiry",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='roaming_inquiry' -> 'connectivity_and_roaming' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='roaming_inquiry' -> 'connectivity_and_roaming'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "How much does international roaming cost in Italy?"
+  },
+  {
+    "intent": "roaming",
+    "sub_intent": "roaming_management",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='roaming_management' -> 'connectivity_and_roaming' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='roaming_management' -> 'connectivity_and_roaming'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "Can I activate roaming from the app?"
+  },
+  {
+    "intent": "network_and_connectivity",
+    "sub_intent": "coverage_and_outage",
+    "sentiment": "non_negative",
+    "urgency": "high",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P1",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority+sub_intent_override.min_priority",
+      "reason": "queue: sub_intent='coverage_and_outage' -> 'connectivity_and_roaming' | priority: urgency='high' -> 'P1' | override: min_priority='P2' with current='P1' -> 'P1' | escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='coverage_and_outage' -> 'connectivity_and_roaming'",
+        "priority: urgency='high' -> 'P1'",
+        "override: min_priority='P2' with current='P1' -> 'P1'",
+        "escalation: not triggered (sentiment='non_negative', urgency='high') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "No signal and no internet at home since morning"
+  },
+  {
+    "intent": "communication_services",
+    "sub_intent": "call_issues",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='call_issues' -> 'connectivity_and_roaming' | priority: urgency='medium' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='call_issues' -> 'connectivity_and_roaming'",
+        "priority: urgency='medium' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "Outgoing calls drop after a few seconds"
+  },
+  {
+    "intent": "communication_services",
+    "sub_intent": "call_issues",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='call_issues' -> 'connectivity_and_roaming' | priority: urgency='medium' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='call_issues' -> 'connectivity_and_roaming'",
+        "priority: urgency='medium' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "I can't send SMS messages to another carrier"
+  },
+  {
+    "intent": "communication_services",
+    "sub_intent": "spam_and_call_blocking",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='spam_and_call_blocking' -> 'connectivity_and_roaming' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='spam_and_call_blocking' -> 'connectivity_and_roaming'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "How do I block spam calls on my number?"
+  },
+  {
+    "intent": "communication_services",
+    "sub_intent": "voicemail_issue",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "connectivity_and_roaming",
+      "base_queue": "connectivity_and_roaming",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='voicemail_issue' -> 'connectivity_and_roaming' | priority: urgency='medium' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='connectivity_and_roaming'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='voicemail_issue' -> 'connectivity_and_roaming'",
+        "priority: urgency='medium' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='connectivity_and_roaming'"
+      ]
+    },
+    "text": "Voicemail isn't notifying me about new messages"
+  },
+  {
+    "intent": "sim_and_esim",
+    "sub_intent": "sim_card_service",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "sim_and_account",
+      "base_queue": "sim_and_account",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='sim_card_service' -> 'sim_and_account' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='sim_and_account'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='sim_card_service' -> 'sim_and_account'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='sim_and_account'"
+      ]
+    },
+    "text": "I need a replacement eSIM for my new phone"
+  },
+  {
+    "intent": "account_and_security",
+    "sub_intent": "account_management",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "sim_and_account",
+      "base_queue": "sim_and_account",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='account_management' -> 'sim_and_account' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='sim_and_account'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='account_management' -> 'sim_and_account'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='sim_and_account'"
+      ]
+    },
+    "text": "How do I update my billing address in my profile?"
+  },
+  {
+    "intent": "billing",
+    "sub_intent": "billing_inquiry",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "billing_and_payments",
+      "base_queue": "billing_and_payments",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='billing_inquiry' -> 'billing_and_payments' | priority: urgency='medium' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='billing_and_payments'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='billing_inquiry' -> 'billing_and_payments'",
+        "priority: urgency='medium' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='billing_and_payments'"
+      ]
+    },
+    "text": "Why was I charged a late fee this month?"
+  },
+  {
+    "intent": "plan_and_tariff",
+    "sub_intent": "plan_upgrade_downgrade",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "plans_and_subscriptions",
+      "base_queue": "plans_and_subscriptions",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='plan_upgrade_downgrade' -> 'plans_and_subscriptions' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='plans_and_subscriptions'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='plan_upgrade_downgrade' -> 'plans_and_subscriptions'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='plans_and_subscriptions'"
+      ]
+    },
+    "text": "I want to switch to a cheaper monthly plan"
+  },
+  {
+    "intent": "plan_and_tariff",
+    "sub_intent": "add_ons_and_lines",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "plans_and_subscriptions",
+      "base_queue": "plans_and_subscriptions",
+      "priority": "P3",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='add_ons_and_lines' -> 'plans_and_subscriptions' | priority: urgency='low' -> 'P3' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='plans_and_subscriptions'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='add_ons_and_lines' -> 'plans_and_subscriptions'",
+        "priority: urgency='low' -> 'P3'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='plans_and_subscriptions'"
+      ]
+    },
+    "text": "Can I add an extra line to my family plan?"
+  },
+  {
+    "intent": "plan_and_tariff",
+    "sub_intent": "plan_cancellation",
+    "sentiment": "non_negative",
+    "urgency": "low",
+    "routing": {
+      "queue": "plans_and_subscriptions",
+      "base_queue": "plans_and_subscriptions",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority+sub_intent_override.min_priority",
+      "reason": "queue: sub_intent='plan_cancellation' -> 'plans_and_subscriptions' | priority: urgency='low' -> 'P3' | override: min_priority='P2' with current='P3' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='plans_and_subscriptions'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='plan_cancellation' -> 'plans_and_subscriptions'",
+        "priority: urgency='low' -> 'P3'",
+        "override: min_priority='P2' with current='P3' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='low') -> queue='plans_and_subscriptions'"
+      ]
+    },
+    "text": "How do I cancel my current plan?"
+  },
+  {
+    "intent": "device_and_setup",
+    "sub_intent": "software_issues",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "devices_and_repairs",
+      "base_queue": "devices_and_repairs",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='software_issues' -> 'devices_and_repairs' | priority: urgency='medium' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='devices_and_repairs'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='software_issues' -> 'devices_and_repairs'",
+        "priority: urgency='medium' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='devices_and_repairs'"
+      ]
+    },
+    "text": "My phone screen glitches after the latest update"
+  },
+  {
+    "intent": "device_and_setup",
+    "sub_intent": "bluetooth_accessories",
+    "sentiment": "non_negative",
+    "urgency": "medium",
+    "routing": {
+      "queue": "devices_and_repairs",
+      "base_queue": "devices_and_repairs",
+      "priority": "P2",
+      "escalate": false,
+      "matched_rule": "sub_intent_to_queue+urgency_to_priority",
+      "reason": "queue: sub_intent='bluetooth_accessories' -> 'devices_and_repairs' | priority: urgency='medium' -> 'P2' | escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='devices_and_repairs'",
+      "needs_review": false,
+      "trace": [
+        "queue: sub_intent='bluetooth_accessories' -> 'devices_and_repairs'",
+        "priority: urgency='medium' -> 'P2'",
+        "escalation: not triggered (sentiment='non_negative', urgency='medium') -> queue='devices_and_repairs'"
+      ]
+    },
+    "text": "My Bluetooth headset won't pair with the device"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "priority_order": ["P0", "P1", "P2", "P3", "P4"],
+  "urgency_to_priority": {
+    "high": "P1",
+    "medium": "P2",
+    "low": "P3"
+  },
+  "default_priority": "P3",
+  "default_queue": "general_and_triage",
+  "escalation_rule": {
+    "sentiment": "negative",
+    "urgency": "high"
+  },
+  "escalation_queue": "senior_support",
+  "escalation_priority": "P1",
+  "sub_intent_to_queue": {
+    "internet_connectivity_issues": "connectivity_and_roaming",
+    "coverage_and_outage": "connectivity_and_roaming",
+    "roaming_inquiry": "connectivity_and_roaming",
+    "roaming_management": "connectivity_and_roaming",
+    "roaming_issues": "connectivity_and_roaming",
+    "call_issues": "connectivity_and_roaming",
+    "messaging_issues": "connectivity_and_roaming",
+    "spam_and_call_blocking": "connectivity_and_roaming",
+    "voicemail_issue": "connectivity_and_roaming",
+
+    "security_and_privacy": "security_queue",
+    "lost_stolen_sim": "security_queue",
+    "account_access": "security_queue",
+
+    "sim_card_service": "sim_and_account",
+    "account_management": "sim_and_account",
+
+    "billing_inquiry": "billing_and_payments",
+    "incorrect_charges_and_refunds": "billing_and_payments",
+    "payment_issue": "billing_and_payments",
+    "transaction_issues": "billing_and_payments",
+    "wallet_and_payment_management": "billing_and_payments",
+
+    "plan_information": "plans_and_subscriptions",
+    "add_ons_and_lines": "plans_and_subscriptions",
+    "plan_upgrade_downgrade": "plans_and_subscriptions",
+    "plan_cancellation": "plans_and_subscriptions",
+
+    "device_setup": "devices_and_repairs",
+    "software_issues": "devices_and_repairs",
+    "hardware_issues": "devices_and_repairs",
+    "bluetooth_accessories": "devices_and_repairs",
+    "device_compatibility": "devices_and_repairs",
+    "device_purchase": "devices_and_repairs",
+    "order_delivery_and_returns": "devices_and_repairs",
+    "warranty_and_insurance_inquiry": "devices_and_repairs",
+    "claims_and_repair": "devices_and_repairs",
+
+    "cloud_and_data_services": "digital_services",
+    "streaming_and_entertainment": "digital_services",
+    "other_digital_services": "digital_services",
+
+    "other_support": "general_and_triage",
+    "no_clear_request": "general_and_triage"
+  },
+  "sub_intent_overrides": {
+    "security_and_privacy": {
+      "min_priority": "P1"
+    },
+    "lost_stolen_sim": {
+      "min_priority": "P1"
+    },
+    "account_access": {
+      "min_priority": "P2"
+    },
+    "incorrect_charges_and_refunds": {
+      "min_priority": "P2"
+    },
+    "payment_issue": {
+      "min_priority": "P2"
+    },
+    "transaction_issues": {
+      "min_priority": "P2"
+    },
+    "coverage_and_outage": {
+      "min_priority": "P2"
+    },
+    "plan_cancellation": {
+      "min_priority": "P2"
+    }
+  }
+}
