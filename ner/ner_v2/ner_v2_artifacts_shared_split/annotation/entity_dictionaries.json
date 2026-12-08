@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "terms": {
+    "DEVICE": [
+      "Samsung Galaxy S21",
+      "iPhone 12",
+      "SIM card",
+      "eSIM",
+      "phone",
+      "mobile device",
+      "smartphone",
+      "smart thermostat",
+      "gaming controller",
+      "VR headset",
+      "VR headsets",
+      "VR",
+      "power bank",
+      "charging cable",
+      "phone holder",
+      "phone mount",
+      "charger",
+      "IoT device",
+      "IoT devices",
+      "smart home hub"
+    ],
+    "DEVICE_COMPONENT": [
+      "SIM slot",
+      "SIM tray",
+      "screen",
+      "battery",
+      "charging port",
+      "camera lens",
+      "camera lenses"
+    ],
+    "SERVICE": [
+      "SIM activation",
+      "Wi-Fi calling",
+      "call forwarding",
+      "call waiting",
+      "mobile data",
+      "voicemail",
+      "international voicemail",
+      "cloud storage",
+      "cloud backup",
+      "international messaging",
+      "secure messaging",
+      "location sharing",
+      "call conferencing",
+      "video conferencing",
+      "international roaming",
+      "mobile service",
+      "data rollover",
+      "messaging app",
+      "email app",
+      "navigation app",
+      "Fortnite",
+      "Self-Service Portal"
+    ],
+    "PLAN": [
+      "data plan",
+      "student data plan",
+      "protection plan",
+      "international data plan",
+      "global data plan",
+      "mobile hotspot plan",
+      "international roaming plan",
+      "individual plan",
+      "messaging plan",
+      "roaming add-on",
+      "service plan"
+    ],
+    "TECHNOLOGY": [
+      "4G LTE",
+      "5G",
+      "4G",
+      "Bluetooth",
+      "Wi-Fi",
+      "VPN",
+      "GPS",
+      "IoT",
+      "VR",
+      "AR"
+    ],
+    "LOCATION": [
+      "Japan",
+      "Canada",
+      "Paris",
+      "Europe"
+    ],
+    "PROVIDER": [
+      "Union Mobile",
+      "Mint Mobile"
+    ],
+    "PAYMENT_METHOD": [
+      "contactless payment",
+      "contactless payments",
+      "credit card",
+      "debit card",
+      "mobile payment",
+      "mobile payments"
+    ]
+  }
+}

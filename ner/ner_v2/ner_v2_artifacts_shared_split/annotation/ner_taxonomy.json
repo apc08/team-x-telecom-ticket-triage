@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "classes": [
+    {
+      "label": "SERVICE",
+      "description": "Телекоммуникационная или цифровая услуга, функция, приложение, платформа, портал или цифровой инструмент.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "PLAN",
+      "description": "Конкретный тарифный план, пакет услуг или подписка с содержательным уточнением.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "DEVICE",
+      "description": "Самостоятельное физическое устройство или аксессуар.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "DEVICE_COMPONENT",
+      "description": "Физическая составная часть устройства.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "TECHNOLOGY",
+      "description": "Технология, технический стандарт или протокол.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "PROVIDER",
+      "description": "Название поставщика телекоммуникационных услуг.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "LOCATION",
+      "description": "Именованная географическая единица: страна, город, континент, часть света, регион или административно-территориальная единица.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "TIME",
+      "description": "Дата, время, продолжительность или срок.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "ERROR_MESSAGE",
+      "description": "Явный код ошибки или фактическое сообщение об ошибке, возвращённое системой.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "PAYMENT_METHOD",
+      "description": "Платёжный инструмент или способ оплаты.",
+      "annotation": "llm",
+      "inference": "deberta"
+    },
+    {
+      "label": "MONEY",
+      "description": "Денежная сумма с указанием валюты.",
+      "annotation": "regex",
+      "inference": "regex"
+    },
+    {
+      "label": "QUANTITY",
+      "description": "Числовая величина с единицей измерения.",
+      "annotation": "regex",
+      "inference": "regex"
+    }
+  ]
+}
