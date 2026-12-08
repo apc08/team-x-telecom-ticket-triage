@@ -40,7 +40,18 @@ class Retriever:
         self.texts = [article_text(a) for a in self.articles]
         self.embedder = SentenceTransformer(EMBEDDER, device=device, **kwargs)
         self.reranker = CrossEncoder(RERANKER, device=device, **kwargs)
-        self.doc_emb = self.embedder.encode(self.texts, normalize_embeddings=True)
+        self.doc_emb = self.article_embeddings(Path(articles_path).with_name("embeddings.npz"))
+
+    def article_embeddings(self, path):
+        """Эмбеддинги статей из файла рядом с базой; пересчет, если статьи изменились."""
+        ids = [a["id"] + a["title"] for a in self.articles]
+        if path.exists():
+            saved = np.load(path)
+            if saved["ids"].tolist() == ids:
+                return saved["emb"]
+        emb = self.embedder.encode(self.texts, normalize_embeddings=True)
+        np.savez(path, ids=np.array(ids), emb=emb)
+        return emb
 
     def rank(self, messages):
         """Для каждого сообщения топ-20 статей по убыванию: индексы, итоговый скор, вероятность реранкера, косинус."""

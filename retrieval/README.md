@@ -6,6 +6,7 @@
 
 - `kb/articles.jsonl` - 127 статей на 37 sub-intent. Поля: `id`, `intent`, `sub_intent`, `title`, `applies_when`, `steps`, `do_not`, `escalate_when`.
 - `kb/queries.jsonl` - 378 синтетических сообщений для оценки, у каждого своя статья `article_id`.
+- `kb/embeddings.npz` - эмбеддинги статей Qwen3-Embedding-0.6B; `retriever.py` пересчитывает их, если база изменилась (на CPU это около 10 минут).
 - `build_kb.py`, `prompt_kb.txt` - генерация статей LLM по репликам операторов из диалогов train.
 - `make_queries.py`, `prompt_queries.txt` - генерация синтетических сообщений.
 - `retriever.py` - поиск.
