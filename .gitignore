@@ -31,3 +31,8 @@ __pycache__/
 
 # Кэш LLM-разметки
 /ner/ner_v2/data/cache/
+
+# Веса моделей скачиваются отдельно
+classifier/saved_model/
+classifier/*.tar.gz
+ner/ner_v2/ner_v2_artifacts/best/

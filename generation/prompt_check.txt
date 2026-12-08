@@ -1,0 +1,7 @@
+Each item below has a knowledge base step and a sentence from a support reply that cites this step.
+
+For each item decide whether everything the sentence tells the customer to do or claims will happen is stated or directly implied by the step. Rephrasing and speaking to the customer in the first person are fine; new actions, facts, numbers, conditions or promises are not.
+
+{items}
+
+Return only a JSON object: {"verdicts": [{"i": 1, "supported": true}, {"i": 2, "supported": false}]}

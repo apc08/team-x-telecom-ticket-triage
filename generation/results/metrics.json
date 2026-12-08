@@ -1,0 +1,22 @@
+{
+ "rerank_threshold": 0.002,
+ "in_domain": 150,
+ "in_domain_refused": 0.053,
+ "answered_fully_grounded": 0.739,
+ "step_sentences": 636,
+ "step_sentences_supported": 0.939,
+ "steps_per_draft": 4.48,
+ "supported_steps_from_gold_sub_intent": 0.683,
+ "no_clear_request": 52,
+ "no_clear_request_refused": 0.942,
+ "offtopic": 25,
+ "offtopic_refused": 0.84,
+ "refusal_reasons": {
+  "in_domain/low_retrieval_score": 6,
+  "in_domain/unsupported_steps": 2,
+  "no_clear_request/low_retrieval_score": 1,
+  "no_clear_request/no_clear_request": 48,
+  "offtopic/low_retrieval_score": 18,
+  "offtopic/unsupported_steps": 3
+ }
+}

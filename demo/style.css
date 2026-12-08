@@ -1,0 +1,119 @@
+/* цвета логотипа Team X: фиолетовый, синий, голубой; без градиентов */
+:root {
+  --violet: #9223fe; --blue: #244efa; --cyan: #00d2ff;
+  --accent-text: #5a1fd6; --accent-soft: rgba(80, 36, 255, 0.08);
+  --text-2: #444a63; --muted: #6b7189; --line: #e3e6f0; --card-2: #f6f7fb;
+  --border: rgba(20, 24, 60, 0.07); --border-strong: rgba(20, 24, 60, 0.16);
+  --good: #16a34a; --good-text: #15803d; --serious: #ea7a2f; --serious-text: #b45309;
+  --critical: #e0394a; --critical-text: #be1e32;
+  --c1: #d08a00; --c2: #8a2be2; --c3: #0d9488; --c4: #e0394a; --c5: #244efa; --c6: #16a34a; --c7: #0891b2;
+  --shadow: 0 1px 2px rgba(20, 24, 60, 0.05), 0 14px 30px -22px rgba(20, 24, 60, 0.35);
+}
+.dark {
+  --accent-text: #b58cff; --accent-soft: rgba(146, 35, 254, 0.16);
+  --text-2: #b4b9cf; --muted: #868ca6; --line: #262b42; --card-2: #1a1e33;
+  --border: rgba(160, 170, 255, 0.08); --border-strong: rgba(160, 170, 255, 0.2);
+  --good-text: #4ade80; --serious-text: #fdba74; --critical-text: #ff8f9a;
+  --c1: #f0b429; --c2: #b58cff; --c3: #2dd4bf; --c4: #ff6b7a; --c5: #6b8cff; --c6: #4ade80; --c7: #22d3ee;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 22px 44px -28px rgba(0, 0, 0, 0.9);
+}
+
+.gradio-container { max-width: 1320px !important; margin: 0 auto !important; }
+footer { display: none !important; }
+.tt-html { padding: 0 !important; border: 0 !important; background: transparent !important; box-shadow: none !important; }
+.tt-primary { background: var(--blue) !important; color: #fff !important; border: 0 !important; border-radius: 999px !important; }
+.tt-primary:hover { background: #1a3fd6 !important; }
+.tt-secondary { border-radius: 999px !important; }
+.gallery-item, .gallery-item * { font-size: 13px !important; }
+.gallery-item { color: var(--text-2) !important; background: var(--card-2) !important; border: 1px solid var(--line) !important;
+  border-radius: 10px !important; }
+.gallery-item:hover { border-color: var(--blue) !important; color: var(--body-text-color) !important; }
+
+.tt-header { display: flex; align-items: center; justify-content: space-between; gap: 14px 20px; flex-wrap: wrap;
+  padding: 6px 2px 16px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.tt-brand { display: flex; align-items: center; gap: 14px; }
+.tt-logo { width: 46px; height: 46px; flex: none; }
+/* Gradio задает цвета svg path, поэтому с !important */
+.tt-logo .tt-logo-ring { fill: none !important; stroke: var(--blue) !important; stroke-width: 1.8px; }
+.tt-logo .tt-logo-solid { fill: var(--blue) !important; stroke: none !important; }
+.tt-logo .tt-logo-hollow { fill: none !important; stroke: var(--violet) !important; stroke-width: 2px; stroke-linejoin: round; }
+.tt-title { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15; }
+.tt-sub { font-size: 12.5px; color: var(--text-2); margin-top: 4px; }
+.tt-team { font-weight: 700; letter-spacing: .22em; color: var(--accent-text); }
+.tt-stages { display: flex; gap: 6px; flex-wrap: wrap; }
+.tt-stage { font-size: 12px; color: var(--text-2); background: var(--block-background-fill); border: 1px solid var(--line);
+  border-radius: 999px; padding: 5px 11px; }
+.tt-stage::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--ec);
+  margin-right: 7px; vertical-align: 1px; }
+.tt-footer { text-align: center; font-size: 12px; color: var(--muted); padding: 18px 0 6px; }
+
+.tt-card { position: relative; overflow: hidden; background: var(--block-background-fill); color: var(--body-text-color);
+  border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; box-shadow: var(--shadow); }
+.tt-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--ec, var(--blue)); opacity: .85; }
+.tt-card-title { font-size: 11px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--muted);
+  margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tt-card-title .tt-pill, .tt-card-title .tt-note { text-transform: none; letter-spacing: 0; }
+.tt-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--ec, var(--blue));
+  margin-right: 8px; vertical-align: 1px; }
+.tt-empty { color: var(--muted); font-size: 13.5px; padding: 16px 0; text-align: center; }
+.tt-note { font-size: 12px; color: var(--muted); }
+
+.tt-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .tt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tt-tile { --ec: var(--muted); border: 1px solid color-mix(in srgb, var(--ec) 55%, transparent); border-radius: 12px;
+  background: color-mix(in srgb, var(--ec) 6%, var(--block-background-fill)); padding: 10px 12px; min-width: 0; }
+.tt-tile.ok { --ec: var(--good); } .tt-tile.warn { --ec: var(--serious); } .tt-tile.bad { --ec: var(--critical); }
+.tt-tile-label { font-size: 11px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.tt-tile-value { font-size: 16px; font-weight: 500; margin-top: 5px; overflow-wrap: anywhere; }
+.tt-tile-note { font-size: 12px; color: var(--muted); margin-top: 3px; overflow-wrap: anywhere; }
+
+.tt-pill { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 500; border-radius: 999px;
+  padding: 2px 9px; border: 1px solid var(--line); color: var(--text-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tt-pill.ok { color: var(--good-text); border-color: var(--good); background: color-mix(in srgb, var(--good) 12%, transparent); }
+.tt-pill.warn { color: var(--serious-text); border-color: var(--serious); background: color-mix(in srgb, var(--serious) 14%, transparent); }
+.tt-pill.bad { color: #fff; border-color: var(--critical); background: var(--critical); }
+.tt-pill.accent { color: var(--accent-text); border-color: var(--border-strong); background: var(--accent-soft); }
+
+.tt-alert { margin-top: 12px; padding: 9px 12px; border-radius: 10px; font-size: 13px; border: 1px solid; }
+.tt-alert.bad { color: var(--critical-text); border-color: var(--critical); background: color-mix(in srgb, var(--critical) 8%, transparent); }
+.tt-alert.warn { color: var(--serious-text); border-color: var(--serious); background: color-mix(in srgb, var(--serious) 8%, transparent); }
+
+.tt-message { font-size: 15px; line-height: 1.8; }
+.tt-ent { border-radius: 6px; padding: 1px 5px; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+  color: var(--ec); background: color-mix(in srgb, var(--ec) 13%, transparent); }
+.tt-ent sup { font-size: 9px; font-weight: 600; letter-spacing: .04em; margin-left: 3px; opacity: .85; }
+.tt-legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.tt-legend span { font-size: 11px; padding: 2px 8px; border-radius: 999px; color: var(--ec);
+  border: 1px solid color-mix(in srgb, var(--ec) 45%, transparent); }
+.ec0 { --ec: var(--muted); } .ec1 { --ec: var(--c1); } .ec2 { --ec: var(--c2); } .ec3 { --ec: var(--c3); }
+.ec4 { --ec: var(--c4); } .ec5 { --ec: var(--c5); } .ec6 { --ec: var(--c6); } .ec7 { --ec: var(--c7); }
+
+.tt-draft { font-size: 15px; line-height: 1.75; }
+.tt-cite { display: inline-block; font-size: 11px; font-weight: 600; color: var(--accent-text); background: var(--accent-soft);
+  border-radius: 6px; padding: 0 6px; margin-left: 4px; vertical-align: 1px; font-variant-numeric: tabular-nums; }
+.tt-removed { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.tt-removed div { font-size: 13px; color: var(--muted); text-decoration: line-through; margin-top: 4px; }
+
+.tt-article { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.tt-article + .tt-article { margin-top: 10px; }
+.tt-article.cited { border-color: var(--blue); box-shadow: 0 0 0 1px color-mix(in srgb, var(--blue) 30%, transparent); }
+.tt-article-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.tt-article-title { font-weight: 500; font-size: 14px; }
+.tt-article-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.tt-bar { height: 5px; border-radius: 999px; background: var(--line); margin-top: 9px; overflow: hidden; }
+.tt-bar > div { height: 100%; background: var(--blue); border-radius: 999px; }
+.tt-article details { margin-top: 8px; font-size: 13px; }
+.tt-article summary { cursor: pointer; color: var(--muted); }
+.tt-article ol { margin: 8px 0 0 18px; padding: 0; }
+.tt-article li { margin: 3px 0; }
+.tt-article li.used { color: var(--accent-text); }
+
+.tt-card details > summary { cursor: pointer; list-style: none; }
+.tt-card details > summary::-webkit-details-marker { display: none; }
+.tt-chevron { display: inline-block; transition: transform .15s; margin-right: 6px; }
+.tt-card details[open] .tt-chevron { transform: rotate(90deg); }
+.tt-trace { font-size: 12.5px; color: var(--text-2); }
+.tt-trace code { font-size: 12px; background: none; padding: 0; }
+.tt-timings { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.tt-timings span { font-size: 12px; color: var(--text-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px;
+  font-variant-numeric: tabular-nums; }
