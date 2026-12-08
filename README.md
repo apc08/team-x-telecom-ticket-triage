@@ -17,9 +17,10 @@
 ## Структура
 
 - `data/` - загрузка и подготовка корпуса, EDA. Сами данные в git не хранятся.
-- `labels/` - разметка (v1, v2, v3), таксономия и общее разбиение train/val/test.
-- `classifiers/` - классификаторы intent, sub-intent, sentiment и urgency.
+- `labels/` - разметка, таксономия и разбиение train/val/test.
+- `classifier/` - классификатор intent, sub-intent, sentiment и urgency.
 - `ner/` - извлечение сущностей.
+- `router/` - очередь, приоритет и эскалация по предсказаниям классификатора.
 - `retrieval/` - база знаний и поиск статей.
 - `generation/` - черновик ответа, проверка groundedness и отказ.
 - `demo/` - демо-приложение.
