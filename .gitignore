@@ -19,6 +19,7 @@ __pycache__/
 
 # Веса и чекпоинты NER-модели
 /ner/ner_v2/ner_v2_artifacts/best/
+/ner/ner_v2/ner_v2_artifacts_shared_split/best/
 /ner/ner_v2/results/
 *.safetensors
 *.pt
@@ -28,6 +29,7 @@ __pycache__/
 # Архивы модели
 /ner/ner_v2/*.zip
 /ner/ner_v2/ner_v2_artifacts/*.zip
+/ner/ner_v2/ner_v2_artifacts_shared_split/*.zip
 
 # Кэш LLM-разметки
 /ner/ner_v2/data/cache/
