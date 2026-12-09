@@ -1,0 +1,12 @@
+.git
+.env
+.venv
+**/__pycache__
+**/.ipynb_checkpoints
+data
+telecom-conversation-corpus
+demo/screenshots
+classifier/*.tar.gz
+**/*.zip
+ner/ner_v2/ner_v2_artifacts/best
+ner/ner_v2/results
