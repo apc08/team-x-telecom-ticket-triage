@@ -1,4 +1,6 @@
 """triage(text): классификатор, NER, маршрутизация, поиск статей и черновик ответа."""
+import argparse
+import json
 import sys
 import time
 from importlib.util import module_from_spec, spec_from_file_location
@@ -12,7 +14,7 @@ from generation.generate import Generator  # noqa: E402
 from retrieval.retriever import Retriever  # noqa: E402
 from router.router import TicketRouter  # noqa: E402
 
-NER_DIR = ROOT / "ner" / "ner_v2" / "ner_v2_artifacts"
+NER_DIR = ROOT / "ner" / "ner_v2" / "ner_v2_artifacts_shared_split"
 
 
 def load_ner():
@@ -55,3 +57,9 @@ class Triage:
         return {**labels, "entities": entities, "queue": route["queue"], "base_queue": route["base_queue"],
                 "priority": route["priority"], "escalate": route["escalate"], "route_trace": route["trace"],
                 "articles": articles, **draft, "ner_source": self.ner_source, "timings": timings}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--text", required=True, help="сообщение клиента")
+    print(json.dumps(Triage()(parser.parse_args().text), ensure_ascii=False, indent=1, default=str))

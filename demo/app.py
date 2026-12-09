@@ -25,6 +25,10 @@ EXAMPLES = [
     "Hi, my phone was stolen an hour ago and I need to block my SIM card right now before someone uses it!",
     "Hi Alex, I'm trying to connect my new Galaxy Buds to my phone but they never show up in Bluetooth.",
     "Hi Jordan, my account number is 4471029384.",
+    # из test
+    "Hi Elsa, I'm calling about my account activity monitoring. I believe there has been some unauthorized usage or fraudulent activity on my account.",
+    "Hi Jeannine, thanks for picking up my call. I'm currently abroad and I've noticed that my data speeds are really slow. I'm not sure why this is happening.",
+    "Hey, I'm calling to cancel my individual plan. I'm sick of the poor service and high prices.",
 ]
 LOGO = """<svg class="tt-logo" viewBox="0 0 48 48" aria-hidden="true">
   <circle class="tt-logo-ring" cx="24" cy="24" r="22"/>
