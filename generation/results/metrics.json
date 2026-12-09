@@ -11,6 +11,8 @@
  "no_clear_request_refused": 0.942,
  "offtopic": 25,
  "offtopic_refused": 0.84,
+ "refusal_precision": 0.897,
+ "refusal_recall": 0.909,
  "refusal_reasons": {
   "in_domain/low_retrieval_score": 6,
   "in_domain/unsupported_steps": 2,
