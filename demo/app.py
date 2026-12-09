@@ -1,4 +1,5 @@
 """Демо: сообщение клиента -> классы и сущности -> очередь и приоритет -> статьи -> черновик ответа."""
+import json
 from html import escape
 from pathlib import Path
 
@@ -7,6 +8,12 @@ import gradio as gr
 from pipeline import Triage
 
 HERE = Path(__file__).parent
+ROUTING = json.loads((HERE.parent / "router" / "routing_config.json").read_text(encoding="utf-8"))
+TAXONOMY = json.loads((HERE.parent / "labels" / "taxonomy_v3.json").read_text(encoding="utf-8"))["intents"]
+SUB_TO_INTENT = {sub: intent for intent, v in TAXONOMY.items() for sub in v["sub_intents"]}
+SUB_DESCRIPTION = {sub: text for v in TAXONOMY.values() for sub, text in v["sub_intents"].items()}
+# в финальной разметке neutral и positive объединены, в таксономии v3 их еще три
+SENTIMENTS = ("negative", "non_negative")
 # категориальные цвета ec1-ec6 заданы в style.css отдельно для светлой и темной темы
 ENTITY_CLASS = {
     "SERVICE": "ec5", "PLAN": "ec2", "DEVICE": "ec3", "DEVICE_COMPONENT": "ec3", "TECHNOLOGY": "ec7", "PROVIDER": "ec0",
@@ -147,19 +154,51 @@ def render_details(r):
             '</details></div>')
 
 
+def render_routes(r=None):
+    """Справочник очередей из конфига маршрутизатора; после разбора подсвечена тема тикета и ее очередь."""
+    queues = {}
+    for sub, queue in ROUTING["sub_intent_to_queue"].items():
+        queues.setdefault(queue, []).append(sub)
+    current = r["sub_intent"] if r else None
+    blocks = []
+    for queue, subs in queues.items():
+        by_intent = {}
+        for sub in subs:
+            floor = ROUTING["sub_intent_overrides"].get(sub, {}).get("min_priority")
+            by_intent.setdefault(SUB_TO_INTENT.get(sub, ""), []).append(
+                f'<span class="tt-topic{" current" if sub == current else ""}" title="{escape(SUB_DESCRIPTION.get(sub, ""))}">'
+                f'{pretty(sub)}</span>'
+                + (f' <span class="tt-pill">не ниже {floor}</span>' if floor else ""))
+        items = "".join(f'<li><span class="tt-note">{pretty(intent)}:</span> {", ".join(names)}</li>'
+                        for intent, names in by_intent.items())
+        blocks.append(f'<div class="tt-route{" current" if current in subs else ""}">'
+                      f'<div class="tt-route-name">{pretty(queue)}</div><ul>{items}</ul></div>')
+    urgency = ", ".join(f"{pretty(u)} {p}" for u, p in ROUTING["urgency_to_priority"].items())
+    esc = ROUTING["escalation_rule"]
+    rules = (f'<div>Срочность и приоритет: {urgency}.</div>'
+             f'<div>Настроение: {", ".join(pretty(x) for x in SENTIMENTS)}.</div>'
+             f'<div class="{"current" if r and r["escalate"] else ""}">{pretty(esc["sentiment"])} и {pretty(esc["urgency"])}: '
+             f'очередь {pretty(ROUTING["escalation_queue"])}, приоритет не ниже {ROUTING["escalation_priority"]}.</div>')
+    extra = f'<span class="tt-pill accent">{pretty(r["queue"])}</span>' if r else ""
+    return ('<div class="tt-card ec5"><details><summary class="tt-card-title" style="margin: 0">'
+            f'<span><span class="tt-chevron">&#9656;</span>Справочник тем и очередей</span>{extra}</summary>'
+            f'<div class="tt-route-rules">{rules}</div><div class="tt-routes">{"".join(blocks)}</div></details></div>')
+
+
 def run(text):
     text = (text or "").strip()
     if not text:
         return blank()
     r = triage(text)
-    return render_message(text, r), render_ticket(r), render_draft(r), render_articles(r), render_details(r)
+    return (render_message(text, r), render_ticket(r), render_draft(r), render_articles(r), render_details(r),
+            render_routes(r))
 
 
 def blank():
     return (card("Сообщение и сущности", empty("Здесь появится сообщение с выделенными сущностями"), tone="ec2"),
             card("Тикет", WELCOME, tone="ec5"),
             card("Черновик ответа", empty("Черновик по найденным статьям"), tone="ec3"),
-            card("Статьи базы знаний", empty("Три самые подходящие статьи")), "")
+            card("Статьи базы знаний", empty("Три самые подходящие статьи")), "", render_routes())
 
 
 def theme():
@@ -198,16 +237,18 @@ with gr.Blocks(title="Ticket Triage · Team X") as demo:
                 submit = gr.Button("Разобрать", variant="primary", elem_classes="tt-primary")
             gr.Examples(EXAMPLES, inputs=message, label="Примеры")
             message_view = gr.HTML(elem_classes="tt-html")
+            routes_view = gr.HTML(elem_classes="tt-html")
         with gr.Column(scale=3, min_width=420):
             ticket_view = gr.HTML(elem_classes="tt-html")
             draft_view = gr.HTML(elem_classes="tt-html")
             articles_view = gr.HTML(elem_classes="tt-html")
             details_view = gr.HTML(elem_classes="tt-html")
     gr.HTML(FOOTER, elem_classes="tt-html")
-    outputs = [message_view, ticket_view, draft_view, articles_view, details_view]
+    outputs = [message_view, ticket_view, draft_view, articles_view, details_view, routes_view]
     demo.load(blank, outputs=outputs)
-    submit.click(run, inputs=message, outputs=outputs)
-    message.submit(run, inputs=message, outputs=outputs)
+    # индикатор загрузки один, на карточке тикета, а не на каждой карточке
+    submit.click(run, inputs=message, outputs=outputs, show_progress_on=ticket_view)
+    message.submit(run, inputs=message, outputs=outputs, show_progress_on=ticket_view)
     clear.click(lambda: ("", *blank()), outputs=[message, *outputs])
 
 if __name__ == "__main__":
