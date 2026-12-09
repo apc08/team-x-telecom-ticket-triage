@@ -81,6 +81,9 @@ def main():
         "no_clear_request_refused": round(df[df["group"] == "no_clear_request"]["refused"].mean(), 3),
         "offtopic": len(offtopic),
         "offtopic_refused": round(df[df["group"] == "offtopic"]["refused"].mean(), 3),
+        # отказ как бинарный классификатор: положительный класс - no_clear_request и сообщения не по теме
+        "refusal_precision": round(float(df.loc[df["refused"], "group"].ne("in_domain").mean()), 3),
+        "refusal_recall": round(float(df.loc[df["group"] != "in_domain", "refused"].mean()), 3),
         "refusal_reasons": {f"{g}/{r}": int(n) for (g, r), n in
                             df[df["refused"]].groupby(["group", "refusal_reason"]).size().items()},
     }

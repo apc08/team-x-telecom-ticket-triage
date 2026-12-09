@@ -11,6 +11,7 @@
 - `make_queries.py`, `prompt_queries.txt` - генерация синтетических сообщений.
 - `retriever.py` - поиск.
 - `compare.py` - сравнение схем, результаты в `results/`.
+- `ner_boost.py` - поиск с учетом сущностей NER, результаты в `results/ner_boost.csv`.
 
 ## Поиск
 
@@ -45,6 +46,10 @@ Retriever().search("I was charged twice for my monthly bill this month", k=3)
 - Число кандидатов для реранкера: при 10 / 20 / 40 эмбеддер находит статью нужного sub-intent в 91 / 97 / 99% случаев, MRR val после реранкера 0.706 / 0.717 / 0.716.
 - Порог отсечения: верную первую статью от неверной сигналы отделяют слабо (AUC 0.67-0.71), неверная обычно из соседнего sub-intent. Порога нет. Для отказа годится `rerank_prob`: у `no_clear_request` медиана 0.02, у верных первых статей 0.23-0.25.
 - Подсказка sub-intent от классификатора поднимает MRR примерно до 0.79, но переносит в поиск ошибки классификатора, в схему не вошла.
+- Сущности NER (модель из `ner/ner_v2/ner_v2_artifacts_shared_split`, сущности есть у 80% сообщений), три способа, вес по val:
+  - сущности дописаны в запрос: MRR test 0.714 против 0.715 без NER;
+  - совпадение текста сущностей с текстом статьи-кандидата: не больше 0.716, с ростом веса хуже;
+  - типы сущностей -> sub-intent (наивный Байес по train, скор добавлен к итоговому): MRR test 0.727, R@1 0.623, R@3 0.798, R@5 0.862 при весе 0.7. Это слабая подсказка темы, как у классификатора, и с теми же переносимыми ошибками; в схему не вошла.
 - База знаний: первая версия без описаний соседних sub-intent в промпте давала статьи, залезающие в чужие темы (вход в аккаунт в `account_management`, подача claim в `warranty_and_insurance_inquiry`). С описаниями соседей пересечения ушли, MRR test на той же схеме поиска вырос с 0.601 до 0.641.
 
 ## Запуск
@@ -55,4 +60,5 @@ Retriever().search("I was charged twice for my monthly bill this month", k=3)
 python retrieval/build_kb.py --labels labels/v3_finetuned/labels_fixed.csv --splits labels/v3_finetuned/splits_fixed.csv --corpus telecom-conversation-corpus/telecom_200k.csv telecom-conversation-corpus/telecom_corpus_supplimental.csv --out retrieval/kb
 python retrieval/make_queries.py --articles retrieval/kb/articles.jsonl --out retrieval/kb
 python retrieval/compare.py --embedder Qwen/Qwen3-Embedding-0.6B --out retrieval/results/compare_Qwen3-Embedding-0.6B.csv
+python retrieval/ner_boost.py
 ```
