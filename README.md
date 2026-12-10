@@ -32,7 +32,7 @@
 | sub-intent | macro-F1 | 0.770 | 0.852 |
 | sentiment | macro-F1 | 0.951 | 0.970 |
 | urgency | macro-F1 | 0.838 | 0.896 |
-| NER, 12 типов | micro-F1 / macro-F1 | 0.584 / 0.613 (val) | 0.828 / 0.736 |
+| NER, 12 типов | micro-F1 / macro-F1 | 0.581 / 0.641 | 0.828 / 0.736 |
 | Поиск статей | Recall@1 / @3 / @5 | 0.597 / 0.783 / 0.849 | 0.599 / 0.799 / 0.861 |
 | Поиск статей | MRR | 0.707 | 0.715 |
 | Черновик | подтвержденных шагов | | 93.9% |
@@ -40,7 +40,7 @@
 | Черновик | отказ на сообщениях с понятной темой | | 5.3% |
 
 - Классификатор: baseline TF-IDF + логистическая регрессия, итоговая модель DeBERTa-v3-large, обученная на train + val. Та же модель, обученная только на train, дает на test 0.901 / 0.833 / 0.979 / 0.906.
-- NER: baseline на правилах и словарях, итоговая система DeBERTa-v3-base + правила для MONEY и QUANTITY. Эталон - разметка LLM на том же разбиении train/val/test.
+- NER: baseline на правилах и словарях (ner_rules.baseline на том же test), итоговая система DeBERTa-v3-base + правила для MONEY и QUANTITY. Эталон - разметка LLM на том же разбиении train/val/test.
 - Поиск: релевантна любая статья того же sub-intent, что у сообщения. Baseline - один эмбеддер, итог - эмбеддер и реранкер.
 - Черновик: 150 сообщений test с понятной темой, 52 без запроса (`no_clear_request`) и 25 сообщений не по теме. Отказ нужен на последних двух группах.
 
@@ -86,14 +86,15 @@ docker run --gpus all --env-file .env -p 7860:7860 -v hf-cache:/hf team-x-triage
 
 ## Модели и данные
 
-| Что | Где используется | Лицензия |
-|---|---|---|
-| [talkmap/telecom-conversation-corpus](https://huggingface.co/datasets/talkmap/telecom-conversation-corpus) | все данные | MIT |
-| [microsoft/deberta-v3-large](https://huggingface.co/microsoft/deberta-v3-large) | классификатор | MIT |
-| [microsoft/deberta-v3-base](https://huggingface.co/microsoft/deberta-v3-base) | NER | MIT |
-| [Qwen/Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | поиск статей | Apache-2.0 |
-| [BAAI/bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) | поиск статей | Apache-2.0 |
-| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | разметка, база знаний, черновик и проверка | Apache-2.0 |
+| Что | Где используется |
+|---|---|
+| [talkmap/telecom-conversation-corpus](https://huggingface.co/datasets/talkmap/telecom-conversation-corpus) | все данные |
+| [microsoft/deberta-v3-large](https://huggingface.co/microsoft/deberta-v3-large) | классификатор |
+| [microsoft/deberta-v3-base](https://huggingface.co/microsoft/deberta-v3-base) | NER |
+| [Qwen/Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | поиск статей |
+| [BAAI/bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) | поиск статей |
+| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | разметка intent, sub-intent, sentiment и urgency, база знаний, черновик и проверка |
+| [openai/gpt-4o-mini](https://openrouter.ai/openai/gpt-4o-mini) | разметка сущностей NER |
 
 Корпус синтетический: диалоги клиентов с поддержкой оператора без разметки. Метки intent, sub-intent, sentiment и urgency получены LLM для первых реплик клиентов из 10 000 диалогов, сущности NER размечены LLM с правилами и словарями, база знаний сгенерирована LLM по репликам операторов из диалогов train.
 
