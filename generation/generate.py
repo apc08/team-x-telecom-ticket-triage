@@ -12,8 +12,8 @@ HERE = Path(__file__).parent
 PROMPT = (HERE / "prompt_draft.txt").read_text(encoding="utf-8")
 CHECK_PROMPT = (HERE / "prompt_check.txt").read_text(encoding="utf-8")
 RETRIES = 3
-# порог подбирается по val (evaluate.py)
-MIN_RERANK_PROB = 0.10
+# порог по val из evaluate.py (results/metrics.json); evaluate.py пересчитывает его при каждом прогоне
+MIN_RERANK_PROB = 0.002
 # модель иногда сама вписывает ссылку в текст, ссылка добавляется отдельно
 CITATION = re.compile(r"\s*[\[(]KB-\d+(?:\.\w+)?(?:,\s*KB-\d+(?:\.\w+)?)*[\])]")
 CLARIFY = ("Thanks for reaching out. Could you tell me a bit more about what is happening "
