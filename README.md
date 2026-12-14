@@ -107,4 +107,5 @@ docker run --gpus all --env-file .env -p 7860:7860 -v hf-cache:/hf team-x-triage
 - Антошина Ярослава
 
 ## Видеовыступление
-[![Смотреть видео](demo/screenshots/double_charge_dark.png)](https://drive.google.com/file/d/1MN7qSNnfymmbEbee3-QH8z97TvoOBXYj/view?usp=sharing)
+Нажмите на превью, чтобы открыть видео
+[![Смотреть видео](demo/assets/pptx.png)](https://drive.google.com/file/d/1MN7qSNnfymmbEbee3-QH8z97TvoOBXYj/view?usp=sharing)
